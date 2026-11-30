@@ -1,0 +1,48 @@
+id: x-asr-480ms-zh-en-punct-int8
+name: X-ASR 中英文语音识别（带标点，MNN）
+author: kaldi
+description: 中英文混合识别，说完自动加标点，MNN 权重，int8 量化
+category: asr
+size: 172.82MB
+type: remote
+tags:
+- 语音
+- ASR
+- MNN
+- 中英混合
+homepage: https://github.com/Gilgamesh-J/X-ASR
+appVersion: '>=3.6.0'
+platforms:
+- android
+currentVersion: v1.0
+versions:
+- version: v1.0
+  date: '2026-11-30'
+  changelog: MNN 权重版本（encoder/decoder/joiner + 元数据 sidecar）
+  storageDir: ''
+  files:
+  - name: encoder.mnn
+    url: https://www.modelscope.cn/models/bikeand/asr/resolve/master/x-asr-480ms-zh-en-punct-int8/encoder.mnn
+    sha256: 2c45f836d82d104edb5e2dbf0c00eb1cfd86322e7f1e0079fad26f87d3ca1044
+    size: 158.49MB
+    sizeBytes: 158490588
+  - name: encoder.mnn.meta
+    url: https://www.modelscope.cn/models/bikeand/asr/resolve/master/x-asr-480ms-zh-en-punct-int8/encoder.mnn.meta
+    sha256: a3c2df4bb98893b2d0d2b7c2e3859456b6d339c3e1b3c2f794a87d4dbf77780a
+    size: 384B
+    sizeBytes: 384
+  - name: decoder.mnn
+    url: https://www.modelscope.cn/models/bikeand/asr/resolve/master/x-asr-480ms-zh-en-punct-int8/decoder.mnn
+    sha256: dd2d19f453d0ad3c842c46854d7914000f6e2f1bbb54bab9abe1e6802c29689d
+    size: 11.35MB
+    sizeBytes: 11353596
+  - name: joiner.mnn
+    url: https://www.modelscope.cn/models/bikeand/asr/resolve/master/x-asr-480ms-zh-en-punct-int8/joiner.mnn
+    sha256: b58f4c54ba1b90d926845f50a56d875f50f7fb1eadd97d8970f696b65f2ae8a8
+    size: 2.64MB
+    sizeBytes: 2644564
+  - name: tokens.txt
+    url: https://www.modelscope.cn/models/bikeand/asr/resolve/master/x-asr-480ms-zh-en-punct-int8/tokens.txt
+    sha256: b818a60878b9aae978cbb8ad594acbd403d76d1af2e31ef4197c84e2dbdba27c
+    size: 58.8KB
+    sizeBytes: 58806

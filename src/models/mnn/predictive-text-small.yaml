@@ -1,0 +1,32 @@
+id: predictive-text-small
+name: 智能联想模型 small 版本
+author: Kor1
+description: 基于 MNN 的 AI 联想词预测模型，int8 权重量化
+category: prediction
+size: 22.9 MB
+type: remote
+tags:
+- 联想
+- AI
+- MNN
+homepage: https://github.com/ximeiorg/predictive-text
+appVersion: '>=3.6.0'
+platforms:
+- android
+currentVersion: v1.0
+versions:
+- version: v1.0
+  date: '2026-11-30'
+  changelog: MNN 权重版本（由 fp32 导出经 MNNConvert 转 int8 权重）
+  storageDir: ''
+  files:
+  - name: vocab.json
+    url: https://www.modelscope.cn/models/bikeand/predictive-text-small/resolve/master/vocab.json
+    sha256: 3f7a6aa773afe6dacf75701f7861257d36a46a26ac70c0f8ee6dd4032cc3b9c2
+    size: 137.8 KB
+    sizeBytes: 141139
+  - name: model.mnn
+    url: https://www.modelscope.cn/models/bikeand/predictive-text-small/resolve/master/model.mnn
+    sha256: ad93348e7072e7bea501e2fe244f7935b678929770b5da2ce4884cda76b34157
+    size: 22.9 MB
+    sizeBytes: 23977628

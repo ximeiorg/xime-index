@@ -1,0 +1,32 @@
+id: ochwpro
+name: 手写模型
+author: Kor1
+description: 基于 Transformer 的手写文字识别模型（MNN，int8 权重量化）
+category: handwriting
+size: 2.2 MB
+type: remote
+tags:
+- 手写
+- MNN
+homepage: https://github.com/ximeiorg/ochwpro
+appVersion: '>=3.6.0'
+platforms:
+- android
+currentVersion: v1.0
+versions:
+- version: v1.0
+  date: '2026-11-30'
+  changelog: MNN 权重版本（下载体积从 7.0MB 降到 2.2MB）
+  storageDir: ''
+  files:
+  - name: ochwpro.mnn
+    # 仓库里的文件名是 ochwpro_w8.mnn；客户端按 name 落盘，故索引里声明为 ochwpro.mnn
+    url: https://www.modelscope.cn/models/bikeand/ochwpro/resolve/master/ochwpro_w8.mnn
+    sha256: 162eeccae92828e5a56ba4ba582b48cd92b55c4eaa17d5fce0bbba3b84fa9a42
+    size: 2.2 MB
+    sizeBytes: 2343160
+  - name: char_index.json
+    url: https://www.modelscope.cn/models/bikeand/ochwpro/resolve/master/char_index.json
+    sha256: 171cf2ac23731428ac9dd28f64be82dece5f66a0ca3d674ffb3b567b51532176
+    size: 50.1 KB
+    sizeBytes: 51317

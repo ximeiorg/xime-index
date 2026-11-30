@@ -29,7 +29,8 @@ from lib import (
 
 # ─── 源码目录 vs 输出目录 ────────────────────────────────
 # 源码: src/rimes/*.yaml, src/plugins/v1/*.yaml, src/plugins/v2/*.yaml, src/models/*.yaml, src/layouts/*.yaml
-# 输出: rimes/index.yaml, plugins/index.yaml, plugins/v2/index.yaml, models/index.yaml, layouts/index.yaml
+# 输出: rimes/index.yaml, plugins/index.yaml, plugins/v2/index.yaml, models/index.yaml,
+#       models/mnn/index.yaml, layouts/index.yaml
 SRC_DIR = os.path.join(ROOT, "src")
 SKIP_FILES = {"index.yaml"}
 
@@ -75,7 +76,7 @@ LAYOUT_FIELDS = [
 
 def check():
     any_needed = False
-    for subdir in ("rimes", "plugins/v1", "plugins/v2", "models", "layouts"):
+    for subdir in ("rimes", "plugins/v1", "plugins/v2", "models", "models/mnn", "layouts"):
         src_dir = os.path.join(SRC_DIR, subdir)
         for fpath in sorted(glob.glob(os.path.join(src_dir, "*.yaml"))):
             basename = os.path.basename(fpath)
@@ -114,7 +115,8 @@ HEADERS = {
     "rimes": "# Xime 输入方案子索引\n# ⚠️ 此文件由 scripts/ci-update.py 自动生成，请勿手动编辑\n",
     "plugins": "# Xime 插件子索引（旧版 Lua/DEX，兼容旧版 App）\n# ⚠️ 此文件由 scripts/ci-update.py 自动生成，请勿手动编辑\n",
     "plugins/v2": "# Xime v2 插件子索引（JS/QuickJS 插件，宿主 >=3.0.0）\n# ⚠️ 此文件由 scripts/ci-update.py 自动生成，请勿手动编辑\n",
-    "models": "# Xime 模型子索引\n# ⚠️ 此文件由 scripts/ci-update.py 自动生成，请勿手动编辑\n",
+    "models": "# Xime 模型子索引（ONNX 权重，兼容旧版 App）\n# ⚠️ 此文件由 scripts/ci-update.py 自动生成，请勿手动编辑\n",
+    "models/mnn": "# Xime 模型子索引（MNN 权重，App >= 3.6.0）\n# ⚠️ 此文件由 scripts/ci-update.py 自动生成，请勿手动编辑\n",
     "layouts": "# Xime 键盘布局子索引\n# ⚠️ 此文件由 scripts/ci-update.py 自动生成，请勿手动编辑\n",
 }
 
@@ -215,6 +217,13 @@ def update(verify=True):
         verify=verify,
     )
     print()
+    # MNN 权重：与旧版 ONNX 索引分离，避免老客户端下载到 .mnn 模型
+    update_source(
+        "models/mnn", "models/mnn", "models", MODEL_FIELDS,
+        lambda d: recalc_model_size(fill_files_checksums(fill_archive(d))), HEADERS["models/mnn"],
+        verify=verify,
+    )
+    print()
     update_source("layouts", "layouts", "layouts", LAYOUT_FIELDS, fill_download_urls, HEADERS["layouts"], verify=verify)
 
     print(f"\n{'=' * 50}")
@@ -235,7 +244,7 @@ def verify():
     errors = []
     unverifiable = []
 
-    for subdir in ("rimes", "plugins/v1", "plugins/v2", "models", "layouts"):
+    for subdir in ("rimes", "plugins/v1", "plugins/v2", "models", "models/mnn", "layouts"):
         src_dir = os.path.join(SRC_DIR, subdir)
         for fpath in sorted(glob.glob(os.path.join(src_dir, "*.yaml"))):
             data = load_yaml(fpath)

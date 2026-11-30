@@ -1,0 +1,47 @@
+id: zipformer-zh-int8
+name: 中文 Zipformer（MNN）
+author: kaldi
+description: 本地语音识别模型，MNN 权重，int8 量化
+category: asr
+size: 171.85MB
+type: remote
+tags:
+- 语音
+- ASR
+- MNN
+homepage: https://www.modelscope.cn/models/bikeand/asr
+appVersion: '>=3.6.0'
+platforms:
+- android
+currentVersion: v1.0
+versions:
+- version: v1.0
+  date: '2026-11-30'
+  changelog: MNN 权重版本（encoder/decoder/joiner + 元数据 sidecar）
+  storageDir: ''
+  files:
+  - name: encoder.mnn
+    url: https://www.modelscope.cn/models/bikeand/asr/resolve/master/zipformer-zh-int8/encoder.mnn
+    sha256: a52035a214ed7403fe1ec6430967abce693ba8e9c6e390637ea5036d8f3d4399
+    size: 164.46MB
+    sizeBytes: 164456072
+  - name: encoder.mnn.meta
+    url: https://www.modelscope.cn/models/bikeand/asr/resolve/master/zipformer-zh-int8/encoder.mnn.meta
+    sha256: a7b180a4a9756a731605f7ff981061f687d24bb34a0fed7d8d5e7b19b1db2adc
+    size: 483B
+    sizeBytes: 483
+  - name: decoder.mnn
+    url: https://www.modelscope.cn/models/bikeand/asr/resolve/master/zipformer-zh-int8/decoder.mnn
+    sha256: 89f12a3d5ea2f01ca8105a6e4f711c81d7ea6555083aebcb9453ab3ebd81ff94
+    size: 5.21MB
+    sizeBytes: 5209596
+  - name: joiner.mnn
+    url: https://www.modelscope.cn/models/bikeand/asr/resolve/master/zipformer-zh-int8/joiner.mnn
+    sha256: 5d1748160d841d4f8cd70af2c3be3e4327a327b52d517319c6e3365108f8abff
+    size: 1.06MB
+    sizeBytes: 1060564
+  - name: tokens.txt
+    url: https://www.modelscope.cn/models/bikeand/asr/resolve/master/zipformer-zh-int8/tokens.txt
+    sha256: 6193c7ea1c96d0d9a1e9652789b40d13a8a913b434a5451e93158f5a09fd6652
+    size: 20.6KB
+    sizeBytes: 20628
