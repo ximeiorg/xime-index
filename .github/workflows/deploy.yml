@@ -9,6 +9,7 @@ on:
       - "rimes/**"
       - "plugins/**"
       - "models/**"
+      - "src/**"
       - "layouts/**"
       - "scripts/**"
       - ".github/workflows/**"
@@ -26,8 +27,11 @@ jobs:
       - name: Install uv
         run: pip install uv
 
-      - name: Fill checksums and regenerate index
-        run: uv run python scripts/ci-update.py
+      # 只生成、不校验：verify 模式会把索引里每个远端文件都下载一遍比对 sha256，
+      # 加上两个 ASR 模型（各 ~165MB）后每次部署要拉 300MB+，慢且易失败。
+      # 校验交给 update-checksums 工作流（它会下载、比对并把结果提交回仓库）。
+      - name: Regenerate indexes
+        run: uv run python scripts/ci-update.py --no-verify
 
       - name: Build Pages output (dist/)
         run: uv run python scripts/build_dist.py

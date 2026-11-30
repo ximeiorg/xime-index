@@ -8,6 +8,7 @@ on:
       - "src/plugins/v1/*.yaml"
       - "src/plugins/v2/*.yaml"
       - "src/models/*.yaml"
+      - "src/models/mnn/*.yaml"
       - "src/layouts/*.yaml"
       - ".github/workflows/update-checksums.yml"
   workflow_dispatch: # 也支持手动触发
@@ -23,8 +24,9 @@ jobs:
       - name: Install uv
         run: pip install uv
 
+      # 只补缺失的 sha256 并重新生成，不做全量远端校验（那是 PR / 周检的活）
       - name: Fill missing sha256/size and regenerate indexes
-        run: uv run python scripts/ci-update.py
+        run: uv run python scripts/ci-update.py --no-verify
 
       # 兜底：ci-update.py 只读 src/，若此处发现 src/ 被改动说明脚本行为异常，直接失败
       - name: Ensure src/ is never modified
@@ -44,6 +46,7 @@ jobs:
                   plugins/index.yaml \
                   plugins/v2/index.yaml \
                   models/index.yaml \
+                  models/mnn/index.yaml \
                   layouts/index.yaml
           if git diff --cached --quiet; then
             echo "No changes to commit"

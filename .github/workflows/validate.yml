@@ -7,10 +7,14 @@ on:
       - "rimes/**"
       - "plugins/**"
       - "models/**"
+      - "src/**"
       - "layouts/**"
       - "scripts/**"
       - ".github/workflows/**"
       - "pyproject.toml"
+  schedule:
+    # 每周一 03:00 UTC 全量校验一次远端 sha256（push 不再校验，靠这里兜底）
+    - cron: "0 3 * * 1"
   push:
     branches: [main]
     paths:
@@ -18,6 +22,7 @@ on:
       - "rimes/**"
       - "plugins/**"
       - "models/**"
+      - "src/**"
       - "layouts/**"
       - "scripts/**"
       - ".github/workflows/**"
@@ -33,9 +38,18 @@ jobs:
         run: pip install uv
 
       # ─── 1. 生成索引并校验结构 ──────────────────────
-      - name: Generate index files and validate structure
+      # push：只生成（不下载远端文件，秒级）
+      - name: Generate index files (push)
+        if: github.event_name == 'push'
+        run: uv run python scripts/ci-update.py --no-verify
+
+      # PR / 每周定时：全量下载比对 sha256（会拉几百 MB，只在这两个时机做）
+      - name: Generate index files + verify sha256 (PR / schedule)
+        if: github.event_name != 'push'
+        run: uv run python scripts/ci-update.py --verify
+
+      - name: Validate index structure
         run: |
-          uv run python scripts/ci-update.py
           python3 -c "
           import yaml, sys
 
@@ -58,6 +72,7 @@ jobs:
           validate('rimes/index.yaml', 'schemas')
           validate('plugins/index.yaml', 'plugins')
           validate('models/index.yaml', 'models')
+          validate('models/mnn/index.yaml', 'models')
           validate('layouts/index.yaml', 'layouts')
 
           # v2 插件索引（index_version 2，含新插件系统元数据）
@@ -101,6 +116,16 @@ jobs:
           python3 -c "
           import yaml, urllib.request, sys
 
+          def reachable(url):
+              # 只取首字节：HEAD 被拒时退回 Range GET，绝不整包下载
+              req = urllib.request.Request(url, method='HEAD')
+              try:
+                  return urllib.request.urlopen(req, timeout=10).getcode()
+              except Exception:
+                  req = urllib.request.Request(url, headers={'Range': 'bytes=0-0'})
+                  with urllib.request.urlopen(req, timeout=10) as r:
+                      return r.getcode()
+
           def check_urls(index_path, items_key, is_model=False):
               failures = 0
               with open(index_path) as f:
@@ -115,7 +140,7 @@ jobs:
                               url = v['archive'].get('url', '')
                               if url:
                                   try:
-                                      code = urllib.request.urlopen(url, timeout=10).getcode()
+                                      code = reachable(url)
                                       print('  OK  {} {} archive ({})'.format(entry['id'], v['version'], code))
                                   except Exception as e:
                                       print('  FAIL {} {} archive → {}'.format(entry['id'], v['version'], e))
@@ -124,7 +149,7 @@ jobs:
                               url = f.get('url', '')
                               if url:
                                   try:
-                                      code = urllib.request.urlopen(url, timeout=10).getcode()
+                                      code = reachable(url)
                                       print('  OK  {} {} {} ({})'.format(entry['id'], v['version'], f['name'], code))
                                   except Exception as e:
                                       print('  FAIL {} {} {} → {}'.format(entry['id'], v['version'], f['name'], e))
@@ -134,7 +159,7 @@ jobs:
                               url = item.get('url', '')
                               if url:
                                   try:
-                                      code = urllib.request.urlopen(url, timeout=10).getcode()
+                                      code = reachable(url)
                                       print('  OK  {} {} ({})'.format(entry['id'], v['version'], code))
                                   except Exception as e:
                                       print('  FAIL {} {} → {}'.format(entry['id'], v['version'], e))
@@ -145,6 +170,7 @@ jobs:
           failures += check_urls('plugins/index.yaml', 'plugins')
           failures += check_urls('plugins/v2/index.yaml', 'plugins')
           failures += check_urls('models/index.yaml', 'models', is_model=True)
+          failures += check_urls('models/mnn/index.yaml', 'models', is_model=True)
           failures += check_urls('layouts/index.yaml', 'layouts')
 
           if failures:

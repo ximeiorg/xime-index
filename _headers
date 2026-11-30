@@ -15,3 +15,11 @@
 /plugins/v2/*.yaml
   Content-Type: text/yaml; charset=utf-8
   Access-Control-Allow-Origin: *
+
+/models/*.yaml
+  Content-Type: text/yaml; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/models/mnn/*.yaml
+  Content-Type: text/yaml; charset=utf-8
+  Access-Control-Allow-Origin: *
