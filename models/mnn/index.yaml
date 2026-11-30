@@ -1,0 +1,163 @@
+# Xime 模型子索引（MNN 权重，App >= 3.6.0）
+# ⚠️ 此文件由 scripts/ci-update.py 自动生成，请勿手动编辑
+index_version: 1
+updated_at: '2026-11-30'
+models:
+- id: ochwpro
+  name: 手写模型
+  author: Kor1
+  description: 基于 Transformer 的手写文字识别模型（MNN，int8 权重量化）
+  category: handwriting
+  size: 2.3 MB
+  type: remote
+  tags:
+  - 手写
+  - MNN
+  homepage: https://github.com/ximeiorg/ochwpro
+  appVersion: '>=3.6.0'
+  platforms:
+  - android
+  currentVersion: v1.0
+  versions:
+  - version: v1.0
+    date: '2026-11-30'
+    changelog: MNN 权重版本（下载体积从 7.0MB 降到 2.2MB）
+    storageDir: ''
+    files:
+    - name: ochwpro.mnn
+      url: https://www.modelscope.cn/models/bikeand/ochwpro/resolve/master/ochwpro_w8.mnn
+      sha256: 162eeccae92828e5a56ba4ba582b48cd92b55c4eaa17d5fce0bbba3b84fa9a42
+      size: 2.2 MB
+      sizeBytes: 2343160
+    - name: char_index.json
+      url: https://www.modelscope.cn/models/bikeand/ochwpro/resolve/master/char_index.json
+      sha256: 171cf2ac23731428ac9dd28f64be82dece5f66a0ca3d674ffb3b567b51532176
+      size: 50.1 KB
+      sizeBytes: 51317
+- id: predictive-text-small
+  name: 智能联想模型 small 版本
+  author: Kor1
+  description: 基于 MNN 的 AI 联想词预测模型，int8 权重量化
+  category: prediction
+  size: 23.0 MB
+  type: remote
+  tags:
+  - 联想
+  - AI
+  - MNN
+  homepage: https://github.com/ximeiorg/predictive-text
+  appVersion: '>=3.6.0'
+  platforms:
+  - android
+  currentVersion: v1.0
+  versions:
+  - version: v1.0
+    date: '2026-11-30'
+    changelog: MNN 权重版本（由 fp32 导出经 MNNConvert 转 int8 权重）
+    storageDir: ''
+    files:
+    - name: vocab.json
+      url: https://www.modelscope.cn/models/bikeand/predictive-text-small/resolve/master/vocab.json
+      sha256: 3f7a6aa773afe6dacf75701f7861257d36a46a26ac70c0f8ee6dd4032cc3b9c2
+      size: 137.8 KB
+      sizeBytes: 141139
+    - name: model.mnn
+      url: https://www.modelscope.cn/models/bikeand/predictive-text-small/resolve/master/model.mnn
+      sha256: ad93348e7072e7bea501e2fe244f7935b678929770b5da2ce4884cda76b34157
+      size: 22.9 MB
+      sizeBytes: 23977628
+- id: x-asr-480ms-zh-en-punct-int8
+  name: X-ASR 中英文语音识别（带标点，MNN）
+  author: kaldi
+  description: 中英文混合识别，说完自动加标点，MNN 权重，int8 量化
+  category: asr
+  size: 164.6 MB
+  type: remote
+  tags:
+  - 语音
+  - ASR
+  - MNN
+  - 中英混合
+  homepage: https://github.com/Gilgamesh-J/X-ASR
+  appVersion: '>=3.6.0'
+  platforms:
+  - android
+  currentVersion: v1.0
+  versions:
+  - version: v1.0
+    date: '2026-11-30'
+    changelog: MNN 权重版本（encoder/decoder/joiner + 元数据 sidecar）
+    storageDir: ''
+    files:
+    - name: encoder.mnn
+      url: https://www.modelscope.cn/models/bikeand/asr/resolve/master/x-asr-480ms-zh-en-punct-int8/encoder.mnn
+      sha256: 2c45f836d82d104edb5e2dbf0c00eb1cfd86322e7f1e0079fad26f87d3ca1044
+      size: 158.49MB
+      sizeBytes: 158490588
+    - name: encoder.mnn.meta
+      url: https://www.modelscope.cn/models/bikeand/asr/resolve/master/x-asr-480ms-zh-en-punct-int8/encoder.mnn.meta
+      sha256: a3c2df4bb98893b2d0d2b7c2e3859456b6d339c3e1b3c2f794a87d4dbf77780a
+      size: 384B
+      sizeBytes: 384
+    - name: decoder.mnn
+      url: https://www.modelscope.cn/models/bikeand/asr/resolve/master/x-asr-480ms-zh-en-punct-int8/decoder.mnn
+      sha256: dd2d19f453d0ad3c842c46854d7914000f6e2f1bbb54bab9abe1e6802c29689d
+      size: 11.35MB
+      sizeBytes: 11353596
+    - name: joiner.mnn
+      url: https://www.modelscope.cn/models/bikeand/asr/resolve/master/x-asr-480ms-zh-en-punct-int8/joiner.mnn
+      sha256: b58f4c54ba1b90d926845f50a56d875f50f7fb1eadd97d8970f696b65f2ae8a8
+      size: 2.64MB
+      sizeBytes: 2644564
+    - name: tokens.txt
+      url: https://www.modelscope.cn/models/bikeand/asr/resolve/master/x-asr-480ms-zh-en-punct-int8/tokens.txt
+      sha256: b818a60878b9aae978cbb8ad594acbd403d76d1af2e31ef4197c84e2dbdba27c
+      size: 58.8KB
+      sizeBytes: 58806
+- id: zipformer-zh-int8
+  name: 中文 Zipformer（MNN）
+  author: kaldi
+  description: 本地语音识别模型，MNN 权重，int8 量化
+  category: asr
+  size: 162.8 MB
+  type: remote
+  tags:
+  - 语音
+  - ASR
+  - MNN
+  homepage: https://www.modelscope.cn/models/bikeand/asr
+  appVersion: '>=3.6.0'
+  platforms:
+  - android
+  currentVersion: v1.0
+  versions:
+  - version: v1.0
+    date: '2026-11-30'
+    changelog: MNN 权重版本（encoder/decoder/joiner + 元数据 sidecar）
+    storageDir: ''
+    files:
+    - name: encoder.mnn
+      url: https://www.modelscope.cn/models/bikeand/asr/resolve/master/zipformer-zh-int8/encoder.mnn
+      sha256: a52035a214ed7403fe1ec6430967abce693ba8e9c6e390637ea5036d8f3d4399
+      size: 164.46MB
+      sizeBytes: 164456072
+    - name: encoder.mnn.meta
+      url: https://www.modelscope.cn/models/bikeand/asr/resolve/master/zipformer-zh-int8/encoder.mnn.meta
+      sha256: a7b180a4a9756a731605f7ff981061f687d24bb34a0fed7d8d5e7b19b1db2adc
+      size: 483B
+      sizeBytes: 483
+    - name: decoder.mnn
+      url: https://www.modelscope.cn/models/bikeand/asr/resolve/master/zipformer-zh-int8/decoder.mnn
+      sha256: 89f12a3d5ea2f01ca8105a6e4f711c81d7ea6555083aebcb9453ab3ebd81ff94
+      size: 5.21MB
+      sizeBytes: 5209596
+    - name: joiner.mnn
+      url: https://www.modelscope.cn/models/bikeand/asr/resolve/master/zipformer-zh-int8/joiner.mnn
+      sha256: 5d1748160d841d4f8cd70af2c3be3e4327a327b52d517319c6e3365108f8abff
+      size: 1.06MB
+      sizeBytes: 1060564
+    - name: tokens.txt
+      url: https://www.modelscope.cn/models/bikeand/asr/resolve/master/zipformer-zh-int8/tokens.txt
+      sha256: 6193c7ea1c96d0d9a1e9652789b40d13a8a913b434a5451e93158f5a09fd6652
+      size: 20.6KB
+      sizeBytes: 20628
