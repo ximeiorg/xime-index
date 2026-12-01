@@ -1,0 +1,32 @@
+id: predictive-text-base
+name: 智能联想模型 base 版本
+author: Kor1
+description: 相比 small 版本，模型更大、预测更准。基于 MNN，int8 权重量化。
+category: prediction
+size: 40.9 MB
+type: remote
+tags:
+- 联想
+- AI
+- MNN
+homepage: https://github.com/ximeiorg/predictive-text
+appVersion: '>=3.6.0'
+platforms:
+- android
+currentVersion: v1.0
+versions:
+- version: v1.0
+  date: '2026-12-01'
+  changelog: MNN 权重版本（由 fp32 导出经 MNNConvert 转 int8 权重，精度与 fp32 对齐）
+  storageDir: ''
+  files:
+  - name: vocab.json
+    url: https://www.modelscope.cn/models/bikeand/predictive-text-base/resolve/master/mnn/vocab.json
+    sha256: 3f7a6aa773afe6dacf75701f7861257d36a46a26ac70c0f8ee6dd4032cc3b9c2
+    size: 137.8 KB
+    sizeBytes: 141139
+  - name: model.mnn
+    url: https://www.modelscope.cn/models/bikeand/predictive-text-base/resolve/master/mnn/model.mnn
+    sha256: c2e64b86f1b4945472746d9147dfddd003624984564395b3819d9c35e2c106ed
+    size: 40.9 MB
+    sizeBytes: 42841884
