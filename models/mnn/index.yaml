@@ -1,7 +1,7 @@
 # Xime 模型子索引（MNN 权重，App >= 3.6.0）
 # ⚠️ 此文件由 scripts/ci-update.py 自动生成，请勿手动编辑
 index_version: 1
-updated_at: '2026-12-01'
+updated_at: '2026-12-02'
 models:
 - id: ochwpro
   name: 手写模型
@@ -66,6 +66,41 @@ models:
       sha256: c2e64b86f1b4945472746d9147dfddd003624984564395b3819d9c35e2c106ed
       size: 40.9 MB
       sizeBytes: 42841884
+- id: predictive-text-base-v2
+  name: 智能联想模型 base v2（Beta）
+  author: Kor1
+  description: Beta 版本：词表从 8k 扩到 14000（3818 单字 + 10182 整词），需要 v3.6.0-alpha.6 及以上版本支持。
+  category: prediction
+  size: 49.8 MB
+  type: remote
+  tags:
+  - 联想
+  - AI
+  - MNN
+  - Beta
+  homepage: https://github.com/ximeiorg/predictive-text
+  appVersion: '>=3.6.0'
+  platforms:
+  - android
+  warning: Beta 版本：词表与 base 不同（候选以整词为主），仍在收集效果反馈，可与 base 随时切回。
+  currentVersion: v2.0-beta
+  versions:
+  - version: v2.0-beta
+    date: '2026-12-02'
+    changelog: Beta 首发。新词表（8k → 14k 整词）、22.9M 参数、seq=64；编码不前置 [BOS]（v2 训练语料无句边界）；int8
+      权重量化，Top-5 与 fp32 一致
+    storageDir: ''
+    files:
+    - name: vocab.json
+      url: https://www.modelscope.cn/models/bikeand/predictive-text-base-v2/resolve/master/vocab.json
+      sha256: dbe1f7c039a5619a806e9e60392fe138fae0a877c4228d49908462fe7c9b7eb7
+      size: 229.7 KB
+      sizeBytes: 235208
+    - name: model.mnn
+      url: https://www.modelscope.cn/models/bikeand/predictive-text-base-v2/resolve/master/mnn/model_int8.mnn
+      sha256: 996d4fbd347848584c4cf5671628dcc9ebd45dcd84d8ed4b79eee380df0d60f3
+      size: 49.6 MB
+      sizeBytes: 52019212
 - id: predictive-text-small
   name: 智能联想模型 small 版本
   author: Kor1

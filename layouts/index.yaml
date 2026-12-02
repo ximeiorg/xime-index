@@ -1,7 +1,7 @@
 # Xime 键盘布局子索引
 # ⚠️ 此文件由 scripts/ci-update.py 自动生成，请勿手动编辑
 index_version: 1
-updated_at: '2026-12-01'
+updated_at: '2026-12-02'
 layouts:
 - id: adcd
   name: 字母顺序布局
@@ -79,7 +79,6 @@ layouts:
     - url: https://cdn.jsdelivr.net/gh/cz-archive/flypy@c906ab6b2ae87e07f659ec3a2a98fafdce7656ae/xime.custom.yaml
       sha256: 3c54792cf406de0f08df343e22db8555d793b9028e9369299ed125505edaa298
       size: 10.8 KB
-      sizeBytes: 11106
 - id: gboard
   name: Gboard 风格布局
   author: Kor1
@@ -296,7 +295,6 @@ layouts:
     - url: https://cdn.jsdelivr.net/gh/cz-archive/number_rows@3ee546e083acd2e93149ed9d71388a4b3f2dd8cc/xime.custom.yaml
       sha256: 88d6e994f193a74ae8be95e134f46cbccbb39d970aed68e6e720dff560b0e271
       size: 2.5 KB
-      sizeBytes: 2591
 - id: qq_pinyin
   name: QQ拼音版布局
   author: YeJing22
