@@ -1,0 +1,34 @@
+id: com.haiseaman.xime.plugin.tencent_asr_custom
+name: 腾讯云混元 ASR（增强版）
+author: HaiSeaman
+description: "自用增强版：腾讯云混元 Hy ASR 3.0 实时语音识别（WebSocket），支持实时输入、个人词典热词与官方可调参数。使用腾讯云控制台获取的 AppID、SecretID、SecretKey"
+type: remote
+tags:
+- 语音
+- ASR
+pluginType: speech
+icon: "🎙️"
+activation: single
+minHostVersion: '3.0.0'
+platforms:
+- android
+capabilities:
+  speech:
+    inputMode: streaming
+    supportsPartialResults: true
+network:
+  hosts:
+  - asr.cloud.tencent.com
+homepage: https://github.com/HaiSeaman/Xime
+license: GPL-3.0
+appVersion: '>=3.0.0'
+currentVersion: 1.0.3
+versions:
+- version: 1.0.3
+  date: '2026-12-22'
+  changelog: 初始发布：腾讯云混元 Hy ASR 3.0 增强版，支持实时输入、个人词典热词与官方可调参数
+  downloadUrl:
+  - url: https://github.com/HaiSeaman/Xime/releases/download/tencent-asr-v1.0.3/tencent-asr-1.0.3.xipk
+    size: 14.4 KB
+    sha256: 7de82f5a7eb172c58f33c3b8ffa078bd35cd746aa1e764534dbc62e55c8c81c0
+    sizeBytes: 14712
