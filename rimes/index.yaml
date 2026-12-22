@@ -1,7 +1,7 @@
 # Xime 输入方案子索引
 # ⚠️ 此文件由 scripts/ci-update.py 自动生成，请勿手动编辑
 index_version: 1
-updated_at: '2026-12-21'
+updated_at: '2026-12-22'
 schemas:
 - id: builtin
   name: 默认方案
@@ -236,8 +236,8 @@ schemas:
       sizeBytes: 26090284
     - url: https://github.com/amzxyz/RIME-LMDG/releases/download/LTS/wanxiang-lts-zh-hans.gram
       sha256: ''
-      size: 366.1 MB
-      sizeBytes: 383924268
+      size: 366.2 MB
+      sizeBytes: 383997996
 - id: rime-wanxiang-flypy-fuzhu
   name: 万象拼音-野鹤辅助
   author: amzxyz
@@ -260,8 +260,8 @@ schemas:
       sizeBytes: 30291570
     - url: https://github.com/amzxyz/RIME-LMDG/releases/download/LTS/wanxiang-lts-zh-hans.gram
       sha256: ''
-      size: 366.1 MB
-      sizeBytes: 383924268
+      size: 366.2 MB
+      sizeBytes: 383997996
 - id: rime-wanxiang-moqi-fuzhu
   name: 万象拼音-墨奇辅助
   author: amzxyz
@@ -284,8 +284,8 @@ schemas:
       sizeBytes: 30403783
     - url: https://github.com/amzxyz/RIME-LMDG/releases/download/LTS/wanxiang-lts-zh-hans.gram
       sha256: ''
-      size: 366.1 MB
-      sizeBytes: 383924268
+      size: 366.2 MB
+      sizeBytes: 383997996
 - id: rime-wanxiang-zrm-fuzhu
   name: 万象拼音-自然码辅助
   author: amzxyz
@@ -308,8 +308,8 @@ schemas:
       sizeBytes: 31423536
     - url: https://github.com/amzxyz/RIME-LMDG/releases/download/LTS/wanxiang-lts-zh-hans.gram
       sha256: ''
-      size: 366.1 MB
-      sizeBytes: 383924268
+      size: 366.2 MB
+      sizeBytes: 383997996
 - id: rime-wbpy-full
   name: 曦码五笔拼音双拼14键17键18键方案库
   author: ximeiorg
