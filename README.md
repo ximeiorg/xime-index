@@ -121,17 +121,36 @@ Android 商店不会展示；Android 端的 sherpa-onnx 模型目前没写 `plat
 
 ### 键盘布局 (Layouts)
 
-布局是「一套 `xime.custom.yaml` 键盘配置」，本索引只保存**引用**，包与资源托管在作者自有仓库。
-交付物（单文件 `xime.custom.yaml` 或含 `themes/`、`fonts/` 的 zip）**必须上传为 GitHub Release 附件**，
+布局是「一套 `xime.custom.yaml` 键盘配置」，本索引只保存**引用**，包与资源托管在作者自有仓库
+（官方布局合集见 [xime-layouts](https://github.com/ximeiorg/xime-layouts)）。交付物（`.xly` 布局包、单文件 `xime.custom.yaml` 或含 `themes/`、`fonts/` 的 zip）**必须上传为 GitHub Release 附件**，
 详见 [LAYOUT_SPEC.md](LAYOUT_SPEC.md)。
 
 | ID | 名称 | 作者 | 标签 | 最低 App 版本 |
 |---|---|---|---|---|
+| `adcd` | 字母顺序布局 | Kor1 | 布局, 全键盘 | >=3.4.0 |
+| `christmas` | 圣诞颂 | Kor1 | 布局, 全键盘, 配色 | >=3.7.0 |
+| `colorful` | 彩色斜向彩虹 | Kor1 | 布局, 全键盘, 配色 | >=3.7.0 |
 | `comma_period` | 逗号句号分开布局 | Kor1 | 布局, 全键盘 | >=3.0.0 |
+| `fcitx5` | Fcitx5 风格布局 | Kor1 | 布局, 全键盘, 配色 | >=3.5.0 |
 | `flypy` | 小鹤双拼带韵母 | Kor1 | 布局, 全键盘 | >=3.0.0 |
+| `frizon` | FRIZON | Kor1 | 布局, 全键盘, 配色 | >=3.8.0 |
+| `gboard` | Gboard 风格布局 | Kor1 | 布局, 全键盘, 配色 | >=3.5.0 |
+| `liquidglass` | 液态玻璃 | Kor1 | 布局, 全键盘, 配色 | >=3.6.1 |
+| `liquidglass-round` | 液态玻璃（大圆角） | Kor1 | 布局, 全键盘, 配色 | >=3.6.1 |
+| `mimipc` | 仿PC快捷键布局 | 寻风 | 布局, 快捷键, 配色 | >=3.0.0 |
+| `modernia` | 翡翠摩登 | Kor1 | 布局, 全键盘, 配色 | >=3.8.0 |
 | `msdouble` | 双拼布局（微软双拼） | Kor1 | 布局, 全键盘 | >=3.0.0 |
+| `newyear` | 元旦 2027 | Kor1 | 布局, 全键盘, 配色 | >=3.8.0 |
 | `no_bubble` | 无气泡布局 | Kor1 | 布局, 全键盘 | >=3.0.0 |
 | `number_rows` | 数字行 | Kor1 | 布局, 全键盘 | >=3.0.0 |
+| `piano` | 钢琴键盘 | Kor1 | 布局, 全键盘, 配色 | >=3.8.0 |
+| `pixel` | 像素街机 | Kor1 | 布局, 全键盘, 配色 | >=3.8.0 |
+| `qq_pinyin` | QQ拼音版布局 | YeJing22 | 布局, 快捷键 | >=3.3.0 |
+| `sougou` | 搜狗输入法风格布局 | Kor1 | 布局, 全键盘, 配色 | >=3.5.0 |
+| `stitch` | 十字绣 | Kor1 | 布局, 全键盘, 配色 | >=3.8.0 |
+| `versa` | VERSA | Kor1 | 布局, 全键盘, 配色 | >=3.8.0 |
+| `wetype` | 微信输入法风格布局 | Kor1 | 布局, 全键盘, 配色 | >=3.5.0 |
+| `wind` | 清风 | Kor1 | 布局, 全键盘, 配色 | >=3.8.0 |
 | `wubi_compact` | 五笔86紧凑布局 | Kor1 | 布局, 全键盘 | >=3.0.0 |
 | `xime_26key_enhance` | 26键多功能布局 | C.C. | 资源加速, 全键盘, 全功能键盘 | >=3.0.0 |
 | `xime_custom_themes` | xime 多主题 | tiengming | 配色 | >=3.0.0 |
