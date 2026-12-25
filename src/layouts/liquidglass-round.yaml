@@ -1,6 +1,6 @@
 id: liquidglass-round
 name: 液态玻璃（大圆角）
-author: kingzcheung
+author: Kor1
 description: 与「液态玻璃」相同，另外给键盘顶部左右两角加 24dp 圆角，底部仍贴屏幕边。需要 v3.6.0+。
 tags:
   - 布局
@@ -8,13 +8,20 @@ tags:
   - 配色
 repo: https://github.com/ximeiorg/xime-layouts
 license: GPL-3.0
-appVersion: ">=3.6.0"
+appVersion: ">=3.6.1"
 requiresSchemes: []
 screenshots:
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261128/liquidglass-round/0.png
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261128/liquidglass-round/1.png
-currentVersion: "1.0.0"
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/liquidglass-round/screenshots/0.png
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/liquidglass-round/screenshots/1.png
+currentVersion: "20261225"
 versions:
+  - version: "20261225"
+    date: "2026-12-25"
+    changelog: "改用 .xly 打包并更新预览截图路径；配置同 1.0.0，声明要求 v3.6.1+。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/liquidglass-round.xly
+        sha256: "aed0b0bd18a085e9fb32bcadc159b06060ef06c8c319876c4380303ed2689e86"
+        size: "1.0 KB"
   - version: "1.0.0"
     date: "2026-11-28"
     changelog: 首个版本：液态玻璃 + 顶部 24dp 大圆角。

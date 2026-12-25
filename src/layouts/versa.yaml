@@ -1,0 +1,28 @@
+id: versa
+name: "VERSA"
+author: Kor1
+description: "黄黑复古工业反转配色：Versa 粗体几何字体（附署名）、纯色芥末黄 / 暖墨黑背景、粗黄框双层键帽 .9.png、Xime 字标；底行逗号句号分列空格两侧。需要 v3.8.0+。"
+tags:
+  - 布局
+  - 全键盘
+  - 配色
+repo: https://github.com/ximeiorg/xime-layouts
+license: GPL-3.0
+appVersion: ">=3.8.0"
+requiresSchemes: []
+# 截图：仅详情页展示（1~5 张），固定到 tag
+screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/versa/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/versa/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/versa/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/versa/screenshots/3.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/versa/screenshots/5.jpg
+currentVersion: "20261225"
+versions:
+  - version: "20261225"
+    date: "2026-12-25"
+    changelog: "首个版本：黄黑复古工业反转配色，Versa 字体、纯色黄 / 墨黑背景、粗框双层键帽 .9.png、Xime 字标；底行逗号句号分列空格两侧。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/versa.xly
+        sha256: "0b8246f6ac5ef3285e2d51fe2c009a5fb6abb18ff731b36c33e9bdcf4f86d5ff"
+        size: "17.3 KB"

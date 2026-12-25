@@ -1,0 +1,27 @@
+id: piano
+name: "钢琴键盘"
+author: Kor1
+description: "26 个字母键按 C4–C#6 半音阶配钢琴音（白键象牙白、黑键深色），功能键 C3–B3；附 sounds/piano/ 33 个 OGG 音效；浅色浅枫木 / 深色深胡桃木双套配色，不透明窄缝小圆角实体键帽。需要 v3.8.0+。"
+tags:
+  - 布局
+  - 全键盘
+  - 配色
+repo: https://github.com/ximeiorg/xime-layouts
+license: GPL-3.0
+appVersion: ">=3.8.0"
+requiresSchemes: []
+# 截图：仅详情页展示（1~5 张），固定到 tag
+screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/piano/screenshots/full-light.png
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/piano/screenshots/full-dark.png
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/piano/screenshots/t9-light.png
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/piano/screenshots/number-light.png
+currentVersion: "20261225"
+versions:
+  - version: "20261225"
+    date: "2026-12-25"
+    changelog: "首个版本：26 键按 C4–C#6 半音阶配钢琴音效，功能键 C3–B3；附 33 个 OGG 音效与浅枫木 / 深胡桃木双套配色。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/piano.xly
+        sha256: "b59dca513155448f1f4f55945d7c17b53ac0a8cd46ed4f8052073fb93ab4154c"
+        size: "157.5 KB"

@@ -1,0 +1,28 @@
+id: frizon
+name: "FRIZON"
+author: Kor1
+description: "FRIZON 几何科技主题：FRIZON 字体（附署名）、简洁浅灰蓝 / 深蓝黑渐变背景、细线青色折角键帽 .9.png、Xime 字标；顶部直角。需要 v3.8.0+。"
+tags:
+  - 布局
+  - 全键盘
+  - 配色
+repo: https://github.com/ximeiorg/xime-layouts
+license: GPL-3.0
+appVersion: ">=3.8.0"
+requiresSchemes: []
+# 截图：仅详情页展示（1~5 张），固定到 tag
+screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/frizon/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/frizon/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/frizon/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/frizon/screenshots/3.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/frizon/screenshots/5.jpg
+currentVersion: "20261225"
+versions:
+  - version: "20261225"
+    date: "2026-12-25"
+    changelog: "首个版本：FRIZON 字体、简洁渐变背景、细线青色折角键帽 .9.png、Xime 字标；亮暗双套配色。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/frizon.xly
+        sha256: "bd5053f8e550624f423cb53398bda6dff2396c5e352b57da60424d83d92a272e"
+        size: "20.9 KB"

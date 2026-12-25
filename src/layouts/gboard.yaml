@@ -12,12 +12,19 @@ appVersion: ">=3.5.0"
 requiresSchemes: []
 # 截图：仅详情页展示（1~5 张），固定到 tag
 screenshots:
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261112/gboard/images/0.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261112/gboard/images/1.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261112/gboard/images/2.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261112/gboard/images/3.jpg
-currentVersion: "1.0.0"
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/gboard/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/gboard/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/gboard/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/gboard/screenshots/3.jpg
+currentVersion: "20261225"
 versions:
+  - version: "20261225"
+    date: "2026-12-25"
+    changelog: "改用 .xly 打包并更新预览截图路径；配置与 7 套配色同 1.0.0。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/gboard.xly
+        sha256: "2dab648011e104617f81fbea0fbb3b53dafde032ef9c5345028ff80e831d9e34"
+        size: "12.2 KB"
   - version: "1.0.0"
     date: "2026-11-12"
     changelog: 首个版本：26 键 / 九键 / 常用符号 / 数字面板，7 套 Gboard 配色，圆形强调色回车。

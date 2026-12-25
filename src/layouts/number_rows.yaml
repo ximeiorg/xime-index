@@ -12,8 +12,15 @@ requiresSchemes: []
 # 截图：仅详情页展示（1~5 张）
 screenshots:
   - https://cdn.jsdelivr.net/gh/cz-archive/number_rows@1.0.1/images/number_rows.jpg
-currentVersion: "1.0.1"
+currentVersion: "20261225"
 versions:
+  - version: "20261225"
+    date: "2026-12-25"
+    changelog: "改用 .xly 打包并更新预览截图路径；配置同 1.0.1。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/number_rows.xly
+        sha256: "b96ea2b3a667f11df0302a03f8dd30a85960afb80035d30089847f51c8017e05"
+        size: "1.1 KB"
   - version: "1.0.1"
     date: "2026-10-18"
     changelog: 内容与 1.0.0 相同，改为通过 Release 附件分发。

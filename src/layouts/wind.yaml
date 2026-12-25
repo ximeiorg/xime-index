@@ -1,0 +1,28 @@
+id: wind
+name: "清风"
+author: Kor1
+description: "清风风感主题：Facon 斜掠笔触字体（Apache-2.0）、流线风带 / 回旋风纹 / 落叶背景图、渐变天青风纹键帽 .9.png、风线 Xime 字标；亮色晴空 / 暗色夜风双套。需要 v3.8.0+。"
+tags:
+  - 布局
+  - 全键盘
+  - 配色
+repo: https://github.com/ximeiorg/xime-layouts
+license: GPL-3.0
+appVersion: ">=3.8.0"
+requiresSchemes: []
+# 截图：仅详情页展示（1~5 张），固定到 tag
+screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/wind/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/wind/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/wind/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/wind/screenshots/3.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/wind/screenshots/5.jpg
+currentVersion: "20261225"
+versions:
+  - version: "20261225"
+    date: "2026-12-25"
+    changelog: "首个版本：Facon 笔触字体、流线风带与回旋风纹背景、渐变天青风纹键帽 .9.png、风线 Xime 字标；亮暗双套。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/wind.xly
+        sha256: "d68f8fb2f663af537f9890cd0be93271ace9f948f2963fc52dde7d04fafd1aba"
+        size: "296.1 KB"

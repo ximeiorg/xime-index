@@ -1,6 +1,6 @@
 id: colorful
 name: 彩色斜向彩虹
-author: kingzcheung
+author: Kor1
 description: 斜向彩虹配色：26 键中英文、数字 / 常用符号面板、九键、笔画与手写全套按键级背景与文字色；十种颜色沿 q-a-z、w-s-x、e-d-c … 斜带渐变，亮 / 暗各一套色带，全键盘 / 面板 / 手写带按键级圆角。需要 v3.7.0+。
 tags:
   - 布局
@@ -12,12 +12,19 @@ appVersion: ">=3.7.0"
 requiresSchemes: []
 # 截图：仅详情页展示（1~5 张），固定到 tag
 screenshots:
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261218/colorful/images/full-light.png
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261218/colorful/images/full-dark.png
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261218/colorful/images/t9-dark.png
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261218/colorful/images/symbols-dark.png
-currentVersion: "1.0.0"
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/colorful/screenshots/full-light.png
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/colorful/screenshots/full-dark.png
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/colorful/screenshots/t9-dark.png
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/colorful/screenshots/symbols-dark.png
+currentVersion: "20261225"
 versions:
+  - version: "20261225"
+    date: "2026-12-25"
+    changelog: "改用 .xly 打包并更新预览截图路径；配色与键位内容同 1.0.0。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/colorful.xly
+        sha256: "9fc404cb75213efbcea8ae6b6783ef7d80bce3b0b7e456d309226a35c41e1bde"
+        size: "2.8 KB"
   - version: "1.0.0"
     date: "2026-12-18"
     changelog: 首个版本：斜向彩虹配色覆盖 26 键中英文、数字 / 常用符号面板、九键、笔画与手写，亮暗两套色带与配套文字色，全键盘 / 面板 / 手写支持按键级圆角。

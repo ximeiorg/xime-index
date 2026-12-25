@@ -1,7 +1,7 @@
 id: adcd
 name: 字母顺序布局
-author: kingzcheung
-description: 26 键按字母顺序（abcdef…）重排，字母键的上滑数字/符号、下滑字根等手势照旧跟随字母。
+author: Kor1
+description: "26 键按字母顺序（abcdef…）重排，字母键的上滑数字/符号、下滑五笔字根、长按大写/变音等手势按字母顺序重排；中英文与平板各一套。"
 tags:
   - 布局
   - 全键盘
@@ -11,9 +11,16 @@ appVersion: ">=3.4.0"
 requiresSchemes: []
 # 截图：仅详情页展示（1~5 张），固定到 tag
 screenshots:
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261115/adcd/0.jpg
-currentVersion: "1.0.0"
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/adcd/screenshots/0.jpg
+currentVersion: "20261225"
 versions:
+  - version: "20261225"
+    date: "2026-12-25"
+    changelog: "补充完整按键级手势配置：上滑数字/符号、下滑五笔字根、长按大写/变音与平板手势；改用 .xly 打包并更新预览截图。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/adcd.xly
+        sha256: "eff0e4e00b89eba5dc2ce25653f54247b1f1fb4c3dea906e2e65d6226e16ddad"
+        size: "3.2 KB"
   - version: "1.0.0"
     date: "2026-11-15"
     changelog: 首个版本：26 键按字母顺序排列（中英各一套，另含平板 12/11/11 行）。

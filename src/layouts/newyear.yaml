@@ -1,0 +1,28 @@
+id: newyear
+name: "元旦 2027"
+author: Kor1
+description: "红金新年主题：键帽 .9.png 红金边框 + 四角梅花，键盘底板烟花 / 祥云 / 灯笼背景图，灯笼 0 的 2027 字标与 18 个新年工具栏图标；亮暗双套；覆盖 26 键、面板、九键、笔画与手写。需要 v3.8.0+。"
+tags:
+  - 布局
+  - 全键盘
+  - 配色
+repo: https://github.com/ximeiorg/xime-layouts
+license: GPL-3.0
+appVersion: ">=3.8.0"
+requiresSchemes: []
+# 截图：仅详情页展示（1~5 张），固定到 tag
+screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/newyear/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/newyear/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/newyear/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/newyear/screenshots/3.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/newyear/screenshots/5.jpg
+currentVersion: "20261225"
+versions:
+  - version: "20261225"
+    date: "2026-12-25"
+    changelog: "首个版本：2027 元旦红金主题，键帽 .9.png 梅花边框、新年烟花 / 祥云 / 灯笼背景图、灯笼 0 的 2027 字标与 18 个新年工具栏图标；亮暗双套。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/newyear.xly
+        sha256: "32043ddbbf834ed5c9b099e7e0ffec06c06f1f57189a97cac062d91efb3ce266"
+        size: "664.5 KB"

@@ -1,12 +1,12 @@
 # Xime 键盘布局子索引
 # ⚠️ 此文件由 scripts/ci-update.py 自动生成，请勿手动编辑
 index_version: 1
-updated_at: '2026-12-22'
+updated_at: '2026-12-26'
 layouts:
 - id: adcd
   name: 字母顺序布局
-  author: kingzcheung
-  description: 26 键按字母顺序（abcdef…）重排，字母键的上滑数字/符号、下滑字根等手势照旧跟随字母。
+  author: Kor1
+  description: 26 键按字母顺序（abcdef…）重排，字母键的上滑数字/符号、下滑五笔字根、长按大写/变音等手势按字母顺序重排；中英文与平板各一套。
   tags:
   - 布局
   - 全键盘
@@ -15,9 +15,17 @@ layouts:
   appVersion: '>=3.4.0'
   requiresSchemes: []
   screenshots:
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261115/adcd/0.jpg
-  currentVersion: 1.0.0
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/adcd/screenshots/0.jpg
+  currentVersion: '20261225'
   versions:
+  - version: '20261225'
+    date: '2026-12-25'
+    changelog: 补充完整按键级手势配置：上滑数字/符号、下滑五笔字根、长按大写/变音与平板手势；改用 .xly 打包并更新预览截图。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/adcd.xly
+      sha256: eff0e4e00b89eba5dc2ce25653f54247b1f1fb4c3dea906e2e65d6226e16ddad
+      size: 3.2 KB
+      sizeBytes: 3314
   - version: 1.0.0
     date: '2026-11-15'
     changelog: 首个版本：26 键按字母顺序排列（中英各一套，另含平板 12/11/11 行）。
@@ -26,9 +34,34 @@ layouts:
       sha256: a09a913fe63bff745c59b1d2e6487cbe23be1679bedfe8b190e495c1106dc034
       size: 1.2 KB
       sizeBytes: 1236
+- id: christmas
+  name: 圣诞颂
+  author: Kor1
+  description: 奶油白键帽 + 圣诞红强调，亮暗双套渐变配色；26 键中英文、数字 / 常用符号、九键、笔画与手写全套；空格与回车圣诞红，底行逗号句号分离。需要
+    v3.7.0+。
+  tags:
+  - 布局
+  - 全键盘
+  - 配色
+  repo: https://github.com/ximeiorg/xime-layouts
+  license: GPL-3.0
+  appVersion: '>=3.7.0'
+  requiresSchemes: []
+  screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/christmas/screenshots/0.jpg
+  currentVersion: '20261225'
+  versions:
+  - version: '20261225'
+    date: '2026-12-25'
+    changelog: 首个版本：奶油白键帽 + 圣诞红强调，亮暗双套渐变配色；覆盖 26 键中英文、数字 / 常用符号、九键、笔画与手写，底行逗号句号分离。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/christmas.xly
+      sha256: baebe3d464e21dc7e54563ee77a0b2c1debe3f83b7d84ab93c37c028813fcd8d
+      size: 2.1 KB
+      sizeBytes: 2183
 - id: colorful
   name: 彩色斜向彩虹
-  author: kingzcheung
+  author: Kor1
   description: 斜向彩虹配色：26 键中英文、数字 / 常用符号面板、九键、笔画与手写全套按键级背景与文字色；十种颜色沿 q-a-z、w-s-x、e-d-c
     … 斜带渐变，亮 / 暗各一套色带，全键盘 / 面板 / 手写带按键级圆角。需要 v3.7.0+。
   tags:
@@ -40,12 +73,20 @@ layouts:
   appVersion: '>=3.7.0'
   requiresSchemes: []
   screenshots:
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261218/colorful/images/full-light.png
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261218/colorful/images/full-dark.png
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261218/colorful/images/t9-dark.png
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261218/colorful/images/symbols-dark.png
-  currentVersion: 1.0.0
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/colorful/screenshots/full-light.png
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/colorful/screenshots/full-dark.png
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/colorful/screenshots/t9-dark.png
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/colorful/screenshots/symbols-dark.png
+  currentVersion: '20261225'
   versions:
+  - version: '20261225'
+    date: '2026-12-25'
+    changelog: 改用 .xly 打包并更新预览截图路径；配色与键位内容同 1.0.0。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/colorful.xly
+      sha256: 9fc404cb75213efbcea8ae6b6783ef7d80bce3b0b7e456d309226a35c41e1bde
+      size: 2.8 KB
+      sizeBytes: 2884
   - version: 1.0.0
     date: '2026-12-18'
     changelog: 首个版本：斜向彩虹配色覆盖 26 键中英文、数字 / 常用符号面板、九键、笔画与手写，亮暗两套色带与配套文字色，全键盘 / 面板 /
@@ -68,8 +109,16 @@ layouts:
   requiresSchemes: []
   screenshots:
   - https://cdn.jsdelivr.net/gh/cz-archive/comma_period@1.0.0/0.jpg
-  currentVersion: 1.0.0
+  currentVersion: '20261225'
   versions:
+  - version: '20261225'
+    date: '2026-12-25'
+    changelog: 改用 .xly 打包并更新预览截图路径；配置同 1.0.0。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/comma_period.xly
+      sha256: f74d2236d3beeb196dd9d5e0cec05834f8331f85648ee0cf3d2afcf17cc9fb24
+      size: 813 B
+      sizeBytes: 813
   - version: 1.0.0
     date: '2026-10-18'
     changelog: 首个版本：标准 4 行布局 + 顶部数字行（中英各 5 行）。
@@ -78,6 +127,30 @@ layouts:
       sha256: 3727498bc94c0867affb14a4af1942572855d720a3cdbae2a93cd8ce651b4099
       size: 1.4 KB
       sizeBytes: 1478
+- id: fcitx5
+  name: Fcitx5 风格布局
+  author: Kor1
+  description: 复刻 Fcitx5 for Android 的键位与几何（圆角 4dp / 横缝 6dp / 竖缝 14dp / 无阴影）；26 键
+    alt 符号与 5 列数字小键盘，附 6 套 Fcitx5 内置配色（跟随亮暗）。需要 v3.5.0+。
+  tags:
+  - 布局
+  - 全键盘
+  - 配色
+  repo: https://github.com/ximeiorg/xime-layouts
+  license: GPL-3.0
+  appVersion: '>=3.5.0'
+  requiresSchemes: []
+  currentVersion: '20261225'
+  versions:
+  - version: '20261225'
+    date: '2026-12-25'
+    changelog: 首个版本：Fcitx5 键位与几何（圆角 4dp / 横缝 6dp / 竖缝 14dp / 无阴影），26 键 alt 符号与 5 列数字小键盘，附
+      6 套 Fcitx5 配色。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/fcitx5.xly
+      sha256: 88f8ce4cb6044c2180fddc2810271eb7e3772e7330f2e0730f5855dfde99fe11
+      size: 7.4 KB
+      sizeBytes: 7563
 - id: flypy
   name: 小鹤双拼带韵母
   author: Kor1
@@ -91,8 +164,16 @@ layouts:
   requiresSchemes: []
   screenshots:
   - https://cdn.jsdelivr.net/gh/cz-archive/flypy@1.0.1/images/0.jpg
-  currentVersion: 1.0.1
+  currentVersion: '20261225'
   versions:
+  - version: '20261225'
+    date: '2026-12-25'
+    changelog: 改用 .xly 打包并更新预览截图路径；配置同 1.0.1。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/flypy.xly
+      sha256: 0def6bc8a172cad2400b36d64d7e1a7732e5e821b7eda76822482f80f786aed5
+      size: 2.9 KB
+      sizeBytes: 3012
   - version: 1.0.1
     date: '2026-10-01'
     changelog: fix bugs。
@@ -109,6 +190,35 @@ layouts:
       sha256: 3c54792cf406de0f08df343e22db8555d793b9028e9369299ed125505edaa298
       size: 10.8 KB
       sizeBytes: 11106
+- id: frizon
+  name: FRIZON
+  author: Kor1
+  description: FRIZON 几何科技主题：FRIZON 字体（附署名）、简洁浅灰蓝 / 深蓝黑渐变背景、细线青色折角键帽 .9.png、Xime 字标；顶部直角。需要
+    v3.8.0+。
+  tags:
+  - 布局
+  - 全键盘
+  - 配色
+  repo: https://github.com/ximeiorg/xime-layouts
+  license: GPL-3.0
+  appVersion: '>=3.8.0'
+  requiresSchemes: []
+  screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/frizon/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/frizon/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/frizon/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/frizon/screenshots/3.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/frizon/screenshots/5.jpg
+  currentVersion: '20261225'
+  versions:
+  - version: '20261225'
+    date: '2026-12-25'
+    changelog: 首个版本：FRIZON 字体、简洁渐变背景、细线青色折角键帽 .9.png、Xime 字标；亮暗双套配色。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/frizon.xly
+      sha256: bd5053f8e550624f423cb53398bda6dff2396c5e352b57da60424d83d92a272e
+      size: 20.9 KB
+      sizeBytes: 21448
 - id: gboard
   name: Gboard 风格布局
   author: Kor1
@@ -123,12 +233,20 @@ layouts:
   appVersion: '>=3.5.0'
   requiresSchemes: []
   screenshots:
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261112/gboard/images/0.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261112/gboard/images/1.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261112/gboard/images/2.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261112/gboard/images/3.jpg
-  currentVersion: 1.0.0
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/gboard/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/gboard/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/gboard/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/gboard/screenshots/3.jpg
+  currentVersion: '20261225'
   versions:
+  - version: '20261225'
+    date: '2026-12-25'
+    changelog: 改用 .xly 打包并更新预览截图路径；配置与 7 套配色同 1.0.0。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/gboard.xly
+      sha256: 2dab648011e104617f81fbea0fbb3b53dafde032ef9c5345028ff80e831d9e34
+      size: 12.2 KB
+      sizeBytes: 12528
   - version: 1.0.0
     date: '2026-11-12'
     changelog: 首个版本：26 键 / 九键 / 常用符号 / 数字面板，7 套 Gboard 配色，圆形强调色回车。
@@ -139,7 +257,7 @@ layouts:
       sizeBytes: 12528
 - id: liquidglass
   name: 液态玻璃
-  author: kingzcheung
+  author: Kor1
   description: 键盘底板与键帽半透明，键帽带左上高光边；暗色主题自动压低半透明键帽的亮度，避免发亮。需要 v3.6.0+。
   tags:
   - 布局
@@ -147,24 +265,32 @@ layouts:
   - 配色
   repo: https://github.com/ximeiorg/xime-layouts
   license: GPL-3.0
-  appVersion: '>=3.6.0'
+  appVersion: '>=3.6.1'
   requiresSchemes: []
   screenshots:
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261128/liquidglass/0.png
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261128/liquidglass/1.png
-  currentVersion: 1.0.0
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/liquidglass/screenshots/0.png
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/liquidglass/screenshots/1.png
+  currentVersion: '20261225'
   versions:
+  - version: '20261225'
+    date: '2026-12-25'
+    changelog: 改用 .xly 打包并更新预览截图路径；配置同 1.0.0，声明要求 v3.6.1+。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/liquidglass.xly
+      sha256: 23eb8f0cd790d8f0cf485b8c71e6f46afa2d8b7e2cfd486176981d60891e3820
+      size: 1010 B
+      sizeBytes: 1010
   - version: 1.0.0
     date: '2026-11-28'
     changelog: 首个版本：底板 58% 不透明 + 键帽 62% 不透明 + 高光边，亮暗各自一套。
     downloadUrl:
     - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261128/liquidglass.zip
       sha256: 7a89a35dd4e07a9ae2fd51a066ecf42d5e0b78859bb99da6a5842d60508f62f7
-      size: 1010 B
+      size: 1.0 KB
       sizeBytes: 1010
 - id: liquidglass-round
   name: 液态玻璃（大圆角）
-  author: kingzcheung
+  author: Kor1
   description: 与「液态玻璃」相同，另外给键盘顶部左右两角加 24dp 圆角，底部仍贴屏幕边。需要 v3.6.0+。
   tags:
   - 布局
@@ -172,13 +298,21 @@ layouts:
   - 配色
   repo: https://github.com/ximeiorg/xime-layouts
   license: GPL-3.0
-  appVersion: '>=3.6.0'
+  appVersion: '>=3.6.1'
   requiresSchemes: []
   screenshots:
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261128/liquidglass-round/0.png
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261128/liquidglass-round/1.png
-  currentVersion: 1.0.0
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/liquidglass-round/screenshots/0.png
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/liquidglass-round/screenshots/1.png
+  currentVersion: '20261225'
   versions:
+  - version: '20261225'
+    date: '2026-12-25'
+    changelog: 改用 .xly 打包并更新预览截图路径；配置同 1.0.0，声明要求 v3.6.1+。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/liquidglass-round.xly
+      sha256: aed0b0bd18a085e9fb32bcadc159b06060ef06c8c319876c4380303ed2689e86
+      size: 1.0 KB
+      sizeBytes: 1044
   - version: 1.0.0
     date: '2026-11-28'
     changelog: 首个版本：液态玻璃 + 顶部 24dp 大圆角。
@@ -249,6 +383,35 @@ layouts:
       sha256: f4ac584e2377b0b359445e0461e65e692c0f1f495a3e340af9630c56fafd2f2a
       size: 8.1 KB
       sizeBytes: 8309
+- id: modernia
+  name: 翡翠摩登
+  author: Kor1
+  description: 装饰艺术绿金主题：Modernia 镂空几何字体（OFL）、四角扇形放射线背景、八角双线金菱键帽 .9.png、Modernia Xime
+    字标；亮色香槟象牙 / 暗色墨绿双套。需要 v3.8.0+。
+  tags:
+  - 布局
+  - 全键盘
+  - 配色
+  repo: https://github.com/ximeiorg/xime-layouts
+  license: GPL-3.0
+  appVersion: '>=3.8.0'
+  requiresSchemes: []
+  screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/modernia/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/modernia/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/modernia/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/modernia/screenshots/3.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/modernia/screenshots/5.jpg
+  currentVersion: '20261225'
+  versions:
+  - version: '20261225'
+    date: '2026-12-25'
+    changelog: 首个版本：Modernia 镂空几何字体、装饰艺术放射线背景、墨绿 / 鎏金八角双线键帽 .9.png、Xime 字标；亮暗双套。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/modernia.xly
+      sha256: 26195bd655941b08bfbbc405bd9d07c0af90cf955a8fe3884f5fd2ec691e9121
+      size: 495.1 KB
+      sizeBytes: 506957
 - id: msdouble
   name: 双拼布局（微软双拼）
   author: Kor1
@@ -262,8 +425,16 @@ layouts:
   requiresSchemes: []
   screenshots:
   - https://cdn.jsdelivr.net/gh/cz-archive/msdouble@1.0.0/images/0.jpg
-  currentVersion: 1.0.0
+  currentVersion: '20261225'
   versions:
+  - version: '20261225'
+    date: '2026-12-25'
+    changelog: 改用 .xly 打包并更新预览截图路径；配置同 1.0.0。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/msdouble.xly
+      sha256: 3d792011c38b2d58e961124a6fae08f84f66dd2ed2b8c8c026fdba394794ba6b
+      size: 3.8 KB
+      sizeBytes: 3865
   - version: 1.0.0
     date: '2026-09-25'
     changelog: 首个版本。
@@ -272,6 +443,36 @@ layouts:
       sha256: 546818990de4e6ed93a4b7f3ea7534141d317b9f89b47d59ddd5d5a54142fb33
       size: 13.6 KB
       sizeBytes: 13974
+- id: newyear
+  name: 元旦 2027
+  author: Kor1
+  description: 红金新年主题：键帽 .9.png 红金边框 + 四角梅花，键盘底板烟花 / 祥云 / 灯笼背景图，灯笼 0 的 2027 字标与 18
+    个新年工具栏图标；亮暗双套；覆盖 26 键、面板、九键、笔画与手写。需要 v3.8.0+。
+  tags:
+  - 布局
+  - 全键盘
+  - 配色
+  repo: https://github.com/ximeiorg/xime-layouts
+  license: GPL-3.0
+  appVersion: '>=3.8.0'
+  requiresSchemes: []
+  screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/newyear/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/newyear/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/newyear/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/newyear/screenshots/3.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/newyear/screenshots/5.jpg
+  currentVersion: '20261225'
+  versions:
+  - version: '20261225'
+    date: '2026-12-25'
+    changelog: 首个版本：2027 元旦红金主题，键帽 .9.png 梅花边框、新年烟花 / 祥云 / 灯笼背景图、灯笼 0 的 2027 字标与 18
+      个新年工具栏图标；亮暗双套。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/newyear.xly
+      sha256: 32043ddbbf834ed5c9b099e7e0ffec06c06f1f57189a97cac062d91efb3ce266
+      size: 664.5 KB
+      sizeBytes: 680480
 - id: no_bubble
   name: 无气泡布局
   author: Kor1
@@ -285,8 +486,16 @@ layouts:
   requiresSchemes: []
   screenshots:
   - https://cdn.jsdelivr.net/gh/cz-archive/no_bubble@1.0.0/0.jpg
-  currentVersion: 1.0.0
+  currentVersion: '20261225'
   versions:
+  - version: '20261225'
+    date: '2026-12-25'
+    changelog: 改用 .xly 打包并更新预览截图路径；配置同 1.0.0。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/no_bubble.xly
+      sha256: 42e02b9cbc6318d65215cdeaef9f0ffef5b98f21a803e871d45fedbd166b5401
+      size: 3.5 KB
+      sizeBytes: 3580
   - version: 1.0.0
     date: '2026-10-02'
     changelog: 首个版本。
@@ -308,8 +517,16 @@ layouts:
   requiresSchemes: []
   screenshots:
   - https://cdn.jsdelivr.net/gh/cz-archive/number_rows@1.0.1/images/number_rows.jpg
-  currentVersion: 1.0.1
+  currentVersion: '20261225'
   versions:
+  - version: '20261225'
+    date: '2026-12-25'
+    changelog: 改用 .xly 打包并更新预览截图路径；配置同 1.0.1。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/number_rows.xly
+      sha256: b96ea2b3a667f11df0302a03f8dd30a85960afb80035d30089847f51c8017e05
+      size: 1.1 KB
+      sizeBytes: 1099
   - version: 1.0.1
     date: '2026-10-18'
     changelog: 内容与 1.0.0 相同，改为通过 Release 附件分发。
@@ -325,6 +542,65 @@ layouts:
     - url: https://cdn.jsdelivr.net/gh/cz-archive/number_rows@3ee546e083acd2e93149ed9d71388a4b3f2dd8cc/xime.custom.yaml
       sha256: 88d6e994f193a74ae8be95e134f46cbccbb39d970aed68e6e720dff560b0e271
       size: 2.5 KB
+      sizeBytes: 2591
+- id: piano
+  name: 钢琴键盘
+  author: Kor1
+  description: 26 个字母键按 C4–C#6 半音阶配钢琴音（白键象牙白、黑键深色），功能键 C3–B3；附 sounds/piano/ 33 个
+    OGG 音效；浅色浅枫木 / 深色深胡桃木双套配色，不透明窄缝小圆角实体键帽。需要 v3.8.0+。
+  tags:
+  - 布局
+  - 全键盘
+  - 配色
+  repo: https://github.com/ximeiorg/xime-layouts
+  license: GPL-3.0
+  appVersion: '>=3.8.0'
+  requiresSchemes: []
+  screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/piano/screenshots/full-light.png
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/piano/screenshots/full-dark.png
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/piano/screenshots/t9-light.png
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/piano/screenshots/number-light.png
+  currentVersion: '20261225'
+  versions:
+  - version: '20261225'
+    date: '2026-12-25'
+    changelog: 首个版本：26 键按 C4–C#6 半音阶配钢琴音效，功能键 C3–B3；附 33 个 OGG 音效与浅枫木 / 深胡桃木双套配色。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/piano.xly
+      sha256: b59dca513155448f1f4f55945d7c17b53ac0a8cd46ed4f8052073fb93ab4154c
+      size: 157.5 KB
+      sizeBytes: 161287
+- id: pixel
+  name: 像素街机
+  author: Kor1
+  description: 像素街机主题：暖纸 / 深蓝双套配色，像素字体子集与单色像素候选栏 / 功能键图标、像素 Xime logo；26 键中英文、数字 /
+    常用符号、九键、笔画与手写，底行逗号句号分离。需要 v3.8.0+。
+  tags:
+  - 布局
+  - 全键盘
+  - 配色
+  repo: https://github.com/ximeiorg/xime-layouts
+  license: GPL-3.0
+  appVersion: '>=3.8.0'
+  requiresSchemes: []
+  screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/pixel/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/pixel/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/pixel/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/pixel/screenshots/3.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/pixel/screenshots/4.jpg
+  currentVersion: '20261225'
+  versions:
+  - version: '20261225'
+    date: '2026-12-25'
+    changelog: 首个版本：暖纸 / 深蓝双套配色，Fusion Pixel 字体子集与单色像素候选栏 / 功能键图标、像素 Xime logo；覆盖
+      26 键、面板、九键、笔画与手写。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/pixel.xly
+      sha256: 8a3c87c67328dfaeb551763fd25ebca3e71bb3438ede9e5254f251e58a571795
+      size: 94.5 KB
+      sizeBytes: 96742
 - id: qq_pinyin
   name: QQ拼音版布局
   author: YeJing22
@@ -373,11 +649,19 @@ layouts:
   appVersion: '>=3.5.0'
   requiresSchemes: []
   screenshots:
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261112/sougou/0.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261112/sougou/1.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261112/sougou/2.jpg
-  currentVersion: 1.0.0
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/sougou/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/sougou/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/sougou/screenshots/2.jpg
+  currentVersion: '20261225'
   versions:
+  - version: '20261225'
+    date: '2026-12-25'
+    changelog: 改用 .xly 打包并更新预览截图路径；配置同 1.0.0。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/sougou.xly
+      sha256: 553506a4dc3a69f0b5b307542932ff7e3e5939836ed56a9d6a2e2216415b8243
+      size: 5.7 KB
+      sizeBytes: 5803
   - version: 1.0.0
     date: '2026-11-12'
     changelog: 首个版本：26 键 / 九键 / 数字 / 符号面板，发送键用主题强调色，橙蓝两套配色。
@@ -386,6 +670,64 @@ layouts:
       sha256: 81f0184710ab6ab151809650f26ad93815039a446c9a89940d4ad1683a81d076
       size: 5.7 KB
       sizeBytes: 5803
+- id: stitch
+  name: 十字绣
+  author: Kor1
+  description: 十字绣主题：Hovden Stitch 绣线字体（补充 a-z 映射）、亚麻织纹与绣花背景、绣线键帽 .9.png、绣绷针线 logo；亮色亚麻
+    / 暗色靛蓝双套配色。需要 v3.8.0+。
+  tags:
+  - 布局
+  - 全键盘
+  - 配色
+  repo: https://github.com/ximeiorg/xime-layouts
+  license: GPL-3.0
+  appVersion: '>=3.8.0'
+  requiresSchemes: []
+  screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/stitch/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/stitch/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/stitch/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/stitch/screenshots/3.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/stitch/screenshots/5.jpg
+  currentVersion: '20261225'
+  versions:
+  - version: '20261225'
+    date: '2026-12-25'
+    changelog: 首个版本：Hovden Stitch 十字绣字体、亚麻织纹与绣花背景、绣线键帽 .9.png、绣绷针线 logo；亮暗双套配色。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/stitch.xly
+      sha256: fe941acbbbe8678e05c5c3aa93b249bb796610102c2a034c7d29ec3e702e2985
+      size: 404.4 KB
+      sizeBytes: 414083
+- id: versa
+  name: VERSA
+  author: Kor1
+  description: 黄黑复古工业反转配色：Versa 粗体几何字体（附署名）、纯色芥末黄 / 暖墨黑背景、粗黄框双层键帽 .9.png、Xime 字标；底行逗号句号分列空格两侧。需要
+    v3.8.0+。
+  tags:
+  - 布局
+  - 全键盘
+  - 配色
+  repo: https://github.com/ximeiorg/xime-layouts
+  license: GPL-3.0
+  appVersion: '>=3.8.0'
+  requiresSchemes: []
+  screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/versa/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/versa/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/versa/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/versa/screenshots/3.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/versa/screenshots/5.jpg
+  currentVersion: '20261225'
+  versions:
+  - version: '20261225'
+    date: '2026-12-25'
+    changelog: 首个版本：黄黑复古工业反转配色，Versa 字体、纯色黄 / 墨黑背景、粗框双层键帽 .9.png、Xime 字标；底行逗号句号分列空格两侧。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/versa.xly
+      sha256: 0b8246f6ac5ef3285e2d51fe2c009a5fb6abb18ff731b36c33e9bdcf4f86d5ff
+      size: 17.3 KB
+      sizeBytes: 17671
 - id: wetype
   name: 微信输入法风格布局
   author: Kor1
@@ -399,20 +741,57 @@ layouts:
   appVersion: '>=3.5.0'
   requiresSchemes: []
   screenshots:
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261112/wetype/0.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261112/wetype/1.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261112/wetype/2.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261112/wetype/3.jpg
-  currentVersion: 1.0.0
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/wetype/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/wetype/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/wetype/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/wetype/screenshots/3.jpg
+  currentVersion: '20261225'
   versions:
+  - version: '20261225'
+    date: '2026-12-25'
+    changelog: 改用 .xly 打包并更新预览截图路径；配置同 1.0.0。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/wetype.xly
+      sha256: 71ec28e362ddf92c6a0c921cfa56a9828db0491378c98bab962073e5556b2cd8
+      size: 5.2 KB
+      sizeBytes: 5376
   - version: 1.0.0
     date: '2026-11-12'
     changelog: 首个版本：26 键 / 九键 / 数字 / 符号面板，微信绿主题，返回键为主题强调色。
     downloadUrl:
     - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261112/wetype.zip
       sha256: c2bf9044da3a5cf006d254c0d1fa4bca96c03f459e89966da3031d0deb558977
-      size: 5.2 KB
+      size: 5.3 KB
       sizeBytes: 5376
+- id: wind
+  name: 清风
+  author: Kor1
+  description: 清风风感主题：Facon 斜掠笔触字体（Apache-2.0）、流线风带 / 回旋风纹 / 落叶背景图、渐变天青风纹键帽 .9.png、风线
+    Xime 字标；亮色晴空 / 暗色夜风双套。需要 v3.8.0+。
+  tags:
+  - 布局
+  - 全键盘
+  - 配色
+  repo: https://github.com/ximeiorg/xime-layouts
+  license: GPL-3.0
+  appVersion: '>=3.8.0'
+  requiresSchemes: []
+  screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/wind/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/wind/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/wind/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/wind/screenshots/3.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/wind/screenshots/5.jpg
+  currentVersion: '20261225'
+  versions:
+  - version: '20261225'
+    date: '2026-12-25'
+    changelog: 首个版本：Facon 笔触字体、流线风带与回旋风纹背景、渐变天青风纹键帽 .9.png、风线 Xime 字标；亮暗双套。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/wind.xly
+      sha256: d68f8fb2f663af537f9890cd0be93271ace9f948f2963fc52dde7d04fafd1aba
+      size: 296.1 KB
+      sizeBytes: 303212
 - id: wubi_compact
   name: 五笔86紧凑布局
   author: Kor1
@@ -426,8 +805,16 @@ layouts:
   requiresSchemes: []
   screenshots:
   - https://cdn.jsdelivr.net/gh/cz-archive/wubi_compact@1.0.1/images/0.jpg
-  currentVersion: 1.0.1
+  currentVersion: '20261225'
   versions:
+  - version: '20261225'
+    date: '2026-12-25'
+    changelog: 改用 .xly 打包并更新预览截图路径；配置同 1.0.1。
+    downloadUrl:
+    - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/wubi_compact.xly
+      sha256: 7e0d146a7f48747f3316a42d0db63d51cdab49334cf27f968fb083b1313c7f6d
+      size: 2.9 KB
+      sizeBytes: 2933
   - version: 1.0.1
     date: '2026-09-25'
     changelog: 首个版本：标准 4 行布局 + 顶部数字行（中英各 5 行）。
@@ -534,7 +921,7 @@ layouts:
     downloadUrl:
     - url: https://github.com/tiengming/xime_flypy_proxy/releases/download/xime_flypy_proxy-v1.0.1/xime.custom.yaml
       sha256: 24aa932b792ef0fc6d2f8e61daf1d8b7b736ffa563d6038cbc41a61b8d991b0f
-      size: 16.6 KB
+      size: 17 KB
       sizeBytes: 17045
 - id: xime_index_net
   name: 扩展商店资源加速

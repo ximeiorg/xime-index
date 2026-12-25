@@ -12,8 +12,15 @@ requiresSchemes: []
 # 截图：仅详情页展示（1~5 张）
 screenshots:
   - https://cdn.jsdelivr.net/gh/cz-archive/msdouble@1.0.0/images/0.jpg
-currentVersion: "1.0.0"
+currentVersion: "20261225"
 versions:
+  - version: "20261225"
+    date: "2026-12-25"
+    changelog: "改用 .xly 打包并更新预览截图路径；配置同 1.0.0。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/msdouble.xly
+        sha256: "3d792011c38b2d58e961124a6fae08f84f66dd2ed2b8c8c026fdba394794ba6b"
+        size: "3.8 KB"
   - version: "1.0.0"
     date: "2026-09-25"
     changelog: 首个版本。

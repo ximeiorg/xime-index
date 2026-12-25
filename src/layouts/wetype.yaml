@@ -11,12 +11,19 @@ license: GPL-3.0
 appVersion: ">=3.5.0"
 requiresSchemes: []
 screenshots:
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261112/wetype/0.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261112/wetype/1.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261112/wetype/2.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261112/wetype/3.jpg
-currentVersion: "1.0.0"
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/wetype/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/wetype/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/wetype/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/wetype/screenshots/3.jpg
+currentVersion: "20261225"
 versions:
+  - version: "20261225"
+    date: "2026-12-25"
+    changelog: "改用 .xly 打包并更新预览截图路径；配置同 1.0.0。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/wetype.xly
+        sha256: "71ec28e362ddf92c6a0c921cfa56a9828db0491378c98bab962073e5556b2cd8"
+        size: "5.2 KB"
   - version: "1.0.0"
     date: "2026-11-12"
     changelog: 首个版本：26 键 / 九键 / 数字 / 符号面板，微信绿主题，返回键为主题强调色。

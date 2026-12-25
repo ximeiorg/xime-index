@@ -1,0 +1,28 @@
+id: stitch
+name: "十字绣"
+author: Kor1
+description: "十字绣主题：Hovden Stitch 绣线字体（补充 a-z 映射）、亚麻织纹与绣花背景、绣线键帽 .9.png、绣绷针线 logo；亮色亚麻 / 暗色靛蓝双套配色。需要 v3.8.0+。"
+tags:
+  - 布局
+  - 全键盘
+  - 配色
+repo: https://github.com/ximeiorg/xime-layouts
+license: GPL-3.0
+appVersion: ">=3.8.0"
+requiresSchemes: []
+# 截图：仅详情页展示（1~5 张），固定到 tag
+screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/stitch/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/stitch/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/stitch/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/stitch/screenshots/3.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/stitch/screenshots/5.jpg
+currentVersion: "20261225"
+versions:
+  - version: "20261225"
+    date: "2026-12-25"
+    changelog: "首个版本：Hovden Stitch 十字绣字体、亚麻织纹与绣花背景、绣线键帽 .9.png、绣绷针线 logo；亮暗双套配色。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/stitch.xly
+        sha256: "fe941acbbbe8678e05c5c3aa93b249bb796610102c2a034c7d29ec3e702e2985"
+        size: "404.4 KB"

@@ -1,0 +1,24 @@
+id: christmas
+name: "圣诞颂"
+author: Kor1
+description: "奶油白键帽 + 圣诞红强调，亮暗双套渐变配色；26 键中英文、数字 / 常用符号、九键、笔画与手写全套；空格与回车圣诞红，底行逗号句号分离。需要 v3.7.0+。"
+tags:
+  - 布局
+  - 全键盘
+  - 配色
+repo: https://github.com/ximeiorg/xime-layouts
+license: GPL-3.0
+appVersion: ">=3.7.0"
+requiresSchemes: []
+# 截图：仅详情页展示（1~5 张），固定到 tag
+screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/christmas/screenshots/0.jpg
+currentVersion: "20261225"
+versions:
+  - version: "20261225"
+    date: "2026-12-25"
+    changelog: "首个版本：奶油白键帽 + 圣诞红强调，亮暗双套渐变配色；覆盖 26 键中英文、数字 / 常用符号、九键、笔画与手写，底行逗号句号分离。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/christmas.xly
+        sha256: "baebe3d464e21dc7e54563ee77a0b2c1debe3f83b7d84ab93c37c028813fcd8d"
+        size: "2.1 KB"

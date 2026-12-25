@@ -12,8 +12,15 @@ requiresSchemes: []
 # 截图：仅详情页展示（1~5 张）
 screenshots:
   - https://cdn.jsdelivr.net/gh/cz-archive/wubi_compact@1.0.1/images/0.jpg
-currentVersion: "1.0.1"
+currentVersion: "20261225"
 versions:
+  - version: "20261225"
+    date: "2026-12-25"
+    changelog: "改用 .xly 打包并更新预览截图路径；配置同 1.0.1。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261225/wubi_compact.xly
+        sha256: "7e0d146a7f48747f3316a42d0db63d51cdab49334cf27f968fb083b1313c7f6d"
+        size: "2.9 KB"
   - version: "1.0.1"
     date: "2026-09-25"
     changelog: 首个版本：标准 4 行布局 + 顶部数字行（中英各 5 行）。
