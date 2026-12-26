@@ -10,6 +10,7 @@ on:
       - "src/models/*.yaml"
       - "src/models/mnn/*.yaml"
       - "src/layouts/*.yaml"
+      - "src/home.yaml"
       - ".github/workflows/update-checksums.yml"
   workflow_dispatch: # 也支持手动触发
 
@@ -28,6 +29,10 @@ jobs:
       - name: Fill missing sha256/size and regenerate indexes
         run: uv run python scripts/ci-update.py --no-verify
 
+      # 根级 home.yaml 供线上 Worker 直接代理 GitHub raw（index.ximei.me/home.yaml）
+      - name: Sync home.yaml from src
+        run: cp src/home.yaml home.yaml
+
       # 兜底：ci-update.py 只读 src/，若此处发现 src/ 被改动说明脚本行为异常，直接失败
       - name: Ensure src/ is never modified
         run: |
@@ -42,7 +47,8 @@ jobs:
           git config user.name "xime-bot[bot]"
           git config user.email "136334520+xime-bot[bot]@users.noreply.github.com"
           # 只提交生成的子索引，绝不提交 src/ 等其他路径
-          git add rimes/index.yaml \
+          git add home.yaml \
+                  rimes/index.yaml \
                   plugins/index.yaml \
                   plugins/v2/index.yaml \
                   models/index.yaml \
