@@ -1,0 +1,87 @@
+# 扩展商店首页配置（人工维护）
+# 条目只引用 type + id，名称/作者/版本/安装状态仍来自各子索引
+index_version: 1
+updated_at: "2026-12-26"
+
+banners:
+  - item: { type: layout, id: newyear }
+    badge: "新上架"
+    title: "元旦 2027"
+    subtitle: "红金新年主题，2027 灯笼字标"
+    image: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/newyear/banner.jpg"
+  - item: { type: layout, id: modernia }
+    badge: "主题"
+    title: "翡翠摩登"
+    subtitle: "装饰艺术绿金主题"
+    image: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/modernia/banner.jpg"
+  - item: { type: layout, id: pixel }
+    badge: "像素风"
+    title: "像素街机"
+    subtitle: "像素字体与像素图标"
+    image: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/pixel/banner.jpg"
+  - item: { type: layout, id: wind }
+    badge: "主题"
+    title: "清风"
+    subtitle: "风感背景与笔触字体"
+    image: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/wind/banner.jpg"
+  - item: { type: layout, id: stitch }
+    badge: "主题"
+    title: "十字绣"
+    subtitle: "亚麻绣布与绣线键帽"
+    image: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/stitch/banner.jpg"
+  - item: { type: layout, id: frizon }
+    badge: "主题"
+    title: "FRIZON"
+    subtitle: "几何科技字体与简洁渐变"
+    image: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/frizon/banner.jpg"
+
+categories:
+  - { id: all, label: "全部" }
+  - { id: layouts, label: "布局", type: layout }
+  - { id: themes, label: "主题", type: layout, tag: "配色" }
+  - { id: plugins, label: "插件", type: plugin }
+  - { id: schemes, label: "方案", type: scheme }
+  - { id: models, label: "模型", type: model }
+
+sections:
+  - id: featured_layouts
+    title: "这些主题值得一试"
+    subtitle: "换一套键盘心情"
+    type: layout
+    items:
+      - newyear
+      - modernia
+      - pixel
+      - wind
+      - stitch
+      - frizon
+
+  - id: more_layouts
+    title: "更多布局"
+    subtitle: "布局、配色与实用功能"
+    type: layout
+    items:
+      - versa
+      - colorful
+      - piano
+      - adcd
+      - comma_period
+      - number_rows
+      - flypy
+      - msdouble
+      - wubi_compact
+
+  - id: plugins
+    title: "扩展插件"
+    subtitle: "让输入更顺手"
+    query: { type: plugin, limit: 5 }
+
+  - id: schemes
+    title: "输入方案"
+    subtitle: "更多输入方式"
+    query: { type: scheme, limit: 5 }
+
+  - id: models
+    title: "模型"
+    subtitle: "联想、语音与手写"
+    query: { type: model, limit: 5 }

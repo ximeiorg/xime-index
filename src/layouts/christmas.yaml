@@ -13,6 +13,7 @@ requiresSchemes: []
 # 截图：仅详情页展示（1~5 张），固定到 tag
 screenshots:
   - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/christmas/screenshots/0.jpg
+cover: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/christmas/cover.jpg"
 currentVersion: "20261225"
 versions:
   - version: "20261225"

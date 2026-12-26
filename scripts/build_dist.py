@@ -11,6 +11,7 @@
     plugins/v2/index.yaml
     models/index.yaml
     layouts/index.yaml
+    home.yaml
 
 用法：
     python scripts/build_dist.py
@@ -25,6 +26,9 @@ DIST = os.path.join(ROOT, "dist")
 
 # 需要发布的顶层条目（文件或目录，逐项复制）
 PUBLISH = ["index.yaml", "_headers", "rimes", "plugins", "models", "layouts"]
+
+# 从 src/ 直接复制后改名的发布文件（人工维护，无需生成子索引）
+SRC_FILES = {"home.yaml": "src/home.yaml"}
 
 
 def main() -> int:
@@ -46,7 +50,17 @@ def main() -> int:
             continue
         count += 1
 
-    print(f"  ✓ 已组装 dist/（{count}/{len(PUBLISH)} 项）")
+    for name, src_rel in SRC_FILES.items():
+        src = os.path.join(ROOT, src_rel)
+        dst = os.path.join(DIST, name)
+        if os.path.isfile(src):
+            shutil.copy2(src, dst)
+            count += 1
+        else:
+            missing.append(name)
+
+    total = len(PUBLISH) + len(SRC_FILES)
+    print(f"  ✓ 已组装 dist/（{count}/{total} 项）")
     for dirpath, _dirs, files in os.walk(DIST):
         for fn in sorted(files):
             rel = os.path.relpath(os.path.join(dirpath, fn), DIST)

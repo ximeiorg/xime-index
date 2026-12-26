@@ -16,6 +16,7 @@ screenshots:
   - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/gboard/screenshots/1.jpg
   - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/gboard/screenshots/2.jpg
   - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/gboard/screenshots/3.jpg
+cover: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/gboard/cover.jpg"
 currentVersion: "20261225"
 versions:
   - version: "20261225"

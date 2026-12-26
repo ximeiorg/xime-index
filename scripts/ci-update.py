@@ -67,7 +67,7 @@ MODEL_FIELDS = [
 LAYOUT_FIELDS = [
     "id", "name", "author", "description", "tags",
     "repo", "homepage", "license", "appVersion", "requiresSchemes",
-    "screenshots", "warning", "currentVersion", "versions",
+    "screenshots", "cover", "warning", "currentVersion", "versions",
 ]
 
 

@@ -110,6 +110,26 @@ jobs:
           print('OK: main index.yaml is valid')
           "
 
+      - name: Validate store home.yaml
+        run: |
+          python3 -c "
+          import yaml
+          with open('src/home.yaml') as f:
+              home = yaml.safe_load(f)
+          assert home.get('index_version') == 1, 'home.yaml: index_version must be 1'
+          assert isinstance(home.get('banners'), list), 'home.yaml: missing banners'
+          for b in home['banners']:
+              item = b.get('item') or {}
+              assert item.get('type') and item.get('id'), 'home.yaml banner missing item'
+              assert b.get('image'), 'home.yaml banner missing image'
+          for s in home.get('sections') or []:
+              assert s.get('id') and s.get('title'), 'home.yaml section missing id/title'
+              items = s.get('items') or []
+              for i in items:
+                  assert isinstance(i, str), 'home.yaml section items must be ids'
+          print('OK: src/home.yaml is valid')
+          "
+
       # ─── 3. 检查下载链接可达性 ───────────────────────
       - name: Check remote download URLs are reachable
         run: |
