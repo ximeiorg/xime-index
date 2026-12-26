@@ -11,11 +11,18 @@ license: GPL-3.0
 appVersion: ">=3.6.1"
 requiresSchemes: []
 screenshots:
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/liquidglass-round/screenshots/0.png
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/liquidglass-round/screenshots/1.png
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/liquidglass-round/screenshots/0.png
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/liquidglass-round/screenshots/1.png
 cover: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/liquidglass-round/cover.jpg"
-currentVersion: "20261225"
+currentVersion: "20261226"
 versions:
+  - version: "20261226"
+    date: "2026-12-26"
+    changelog: "补充主题封面并重新打包 .xly，配置同 20261225。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261226/liquidglass-round.xly
+        sha256: "8112d981e6b946057e77d358b1029c94f49345ccf29acc814b3e8358e6555e1f"
+        size: "1.0 KB"
   - version: "20261225"
     date: "2026-12-25"
     changelog: "改用 .xly 打包并更新预览截图路径；配置同 1.0.0，声明要求 v3.6.1+。"

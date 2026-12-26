@@ -10,8 +10,15 @@ repo: https://github.com/ximeiorg/xime-layouts
 license: GPL-3.0
 appVersion: ">=3.5.0"
 requiresSchemes: []
-currentVersion: "20261225"
+currentVersion: "20261226"
 versions:
+  - version: "20261226"
+    date: "2026-12-26"
+    changelog: "补充平板 26 键中英文与数字面板键位、手势和配色；重新打包。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261226/fcitx5.xly
+        sha256: "812fe0ce16da0e19aa2454418d73187eaab3e1aa5fd431fa2a2e3065924140ca"
+        size: "7.6 KB"
   - version: "20261225"
     date: "2026-12-25"
     changelog: "首个版本：Fcitx5 键位与几何（圆角 4dp / 横缝 6dp / 竖缝 14dp / 无阴影），26 键 alt 符号与 5 列数字小键盘，附 6 套 Fcitx5 配色。"

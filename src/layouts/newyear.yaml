@@ -12,14 +12,21 @@ appVersion: ">=3.8.0"
 requiresSchemes: []
 # 截图：仅详情页展示（1~5 张），固定到 tag
 screenshots:
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/newyear/screenshots/0.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/newyear/screenshots/1.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/newyear/screenshots/2.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/newyear/screenshots/3.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/newyear/screenshots/5.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/newyear/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/newyear/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/newyear/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/newyear/screenshots/3.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/newyear/screenshots/5.jpg
 cover: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/newyear/cover.jpg"
-currentVersion: "20261225"
+currentVersion: "20261226"
 versions:
+  - version: "20261226"
+    date: "2026-12-26"
+    changelog: "补充主题横幅、封面与平板数字 / 常用符号面板配色；重新打包。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261226/newyear.xly
+        sha256: "d027b317217e5e2c971c8fc104d49ce870208e46bbb77a9a438e58e959e96b84"
+        size: "664.5 KB"
   - version: "20261225"
     date: "2026-12-25"
     changelog: "首个版本：2027 元旦红金主题，键帽 .9.png 梅花边框、新年烟花 / 祥云 / 灯笼背景图、灯笼 0 的 2027 字标与 18 个新年工具栏图标；亮暗双套。"

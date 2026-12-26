@@ -12,14 +12,21 @@ appVersion: ">=3.8.0"
 requiresSchemes: []
 # 截图：仅详情页展示（1~5 张），固定到 tag
 screenshots:
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/pixel/screenshots/0.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/pixel/screenshots/1.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/pixel/screenshots/2.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/pixel/screenshots/3.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/pixel/screenshots/4.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/pixel/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/pixel/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/pixel/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/pixel/screenshots/3.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/pixel/screenshots/4.jpg
 cover: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/pixel/cover.jpg"
-currentVersion: "20261225"
+currentVersion: "20261226"
 versions:
+  - version: "20261226"
+    date: "2026-12-26"
+    changelog: "补充主题横幅、封面与平板数字 / 常用符号面板配色，并完善平板功能键图标与逗号句号宽度；重新打包。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261226/pixel.xly
+        sha256: "1390d3c63076614df25f47a55564f1dbef7adaa76d8cdf507fda2e7eb319b4cc"
+        size: "94.5 KB"
   - version: "20261225"
     date: "2026-12-25"
     changelog: "首个版本：暖纸 / 深蓝双套配色，Fusion Pixel 字体子集与单色像素候选栏 / 功能键图标、像素 Xime logo；覆盖 26 键、面板、九键、笔画与手写。"

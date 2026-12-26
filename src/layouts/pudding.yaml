@@ -1,0 +1,29 @@
+id: pudding
+name: "焦糖布丁"
+author: Kor1
+description: "暖奶茶色软萌主题：燕麦奶底 + 纯白大圆角胶囊键帽 + 可可棕粗体字，焦糖 space 字标空格、布丁杯 Logo 与圆润线条图标；自带子集改名定制字体 PuddingPop / PuddingPopRound（SIL OFL），亮暗双套；覆盖 26 键、数字/常用符号面板、九键、笔画与手写，并适配平板。需要 v3.8.0+。"
+tags:
+  - 布局
+  - 全键盘
+  - 配色
+  - 甜品
+repo: https://github.com/ximeiorg/xime-layouts
+license: GPL-3.0
+appVersion: ">=3.8.0"
+requiresSchemes: []
+screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/pudding/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/pudding/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/pudding/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/pudding/screenshots/4.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/pudding/screenshots/5.jpg
+cover: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/pudding/cover.jpg"
+currentVersion: "20261226"
+versions:
+  - version: "20261226"
+    date: "2026-12-26"
+    changelog: "首个版本：暖奶茶色胶囊键帽主题，焦糖 space 字标空格、布丁杯 Logo、配套自制 PuddingPop 字体与圆润线条图标；亮暗双套，覆盖 26 键 / 面板 / 九键 / 笔画 / 手写并适配平板。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261226/pudding.xly
+        sha256: "37b151303298d6121aa0c21311947cc77eed98b8e38ce4554d2276b4fe0e9e5d"
+        size: "51.9 KB"

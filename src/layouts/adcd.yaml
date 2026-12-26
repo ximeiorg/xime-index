@@ -11,10 +11,17 @@ appVersion: ">=3.4.0"
 requiresSchemes: []
 # 截图：仅详情页展示（1~5 张），固定到 tag
 screenshots:
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/adcd/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/adcd/screenshots/0.jpg
 cover: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/adcd/cover.jpg"
-currentVersion: "20261225"
+currentVersion: "20261226"
 versions:
+  - version: "20261226"
+    date: "2026-12-26"
+    changelog: "补充主题封面并重新打包 .xly，配置同 20261225。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261226/adcd.xly
+        sha256: "737fe7e86acb6ff4e9c3cd58ca702184c30692fceb713777d4d6eb83579fe326"
+        size: "3.2 KB"
   - version: "20261225"
     date: "2026-12-25"
     changelog: "补充完整按键级手势配置：上滑数字/符号、下滑五笔字根、长按大写/变音与平板手势；改用 .xly 打包并更新预览截图。"

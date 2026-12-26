@@ -12,13 +12,20 @@ appVersion: ">=3.8.0"
 requiresSchemes: []
 # 截图：仅详情页展示（1~5 张），固定到 tag
 screenshots:
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/piano/screenshots/full-light.png
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/piano/screenshots/full-dark.png
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/piano/screenshots/t9-light.png
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/piano/screenshots/number-light.png
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/piano/screenshots/full-light.png
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/piano/screenshots/full-dark.png
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/piano/screenshots/t9-light.png
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/piano/screenshots/number-light.png
 cover: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/piano/cover.jpg"
-currentVersion: "20261225"
+currentVersion: "20261226"
 versions:
+  - version: "20261226"
+    date: "2026-12-26"
+    changelog: "补充主题封面与平板 26 键中英文、数字 / 常用符号面板键位、钢琴音效与木纹配色；重新打包。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261226/piano.xly
+        sha256: "ea8d27753007c3a5807515fac73bc2abfb548dc4d8475019d978df472ed1220a"
+        size: "157.7 KB"
   - version: "20261225"
     date: "2026-12-25"
     changelog: "首个版本：26 键按 C4–C#6 半音阶配钢琴音效，功能键 C3–B3；附 33 个 OGG 音效与浅枫木 / 深胡桃木双套配色。"

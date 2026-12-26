@@ -12,10 +12,17 @@ appVersion: ">=3.7.0"
 requiresSchemes: []
 # 截图：仅详情页展示（1~5 张），固定到 tag
 screenshots:
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/christmas/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/christmas/screenshots/0.jpg
 cover: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/christmas/cover.jpg"
-currentVersion: "20261225"
+currentVersion: "20261226"
 versions:
+  - version: "20261226"
+    date: "2026-12-26"
+    changelog: "补充主题封面与平板数字 / 常用符号面板配色，平板底行加入逗号句号与 🎄 装饰回车；重新打包。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261226/christmas.xly
+        sha256: "3cfdb1fa03f36ff447f1a4e70e95300dab3c5a30d145c153be105de55d749926"
+        size: "2.2 KB"
   - version: "20261225"
     date: "2026-12-25"
     changelog: "首个版本：奶油白键帽 + 圣诞红强调，亮暗双套渐变配色；覆盖 26 键中英文、数字 / 常用符号、九键、笔画与手写，底行逗号句号分离。"

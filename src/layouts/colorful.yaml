@@ -12,13 +12,20 @@ appVersion: ">=3.7.0"
 requiresSchemes: []
 # 截图：仅详情页展示（1~5 张），固定到 tag
 screenshots:
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/colorful/screenshots/full-light.png
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/colorful/screenshots/full-dark.png
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/colorful/screenshots/t9-dark.png
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/colorful/screenshots/symbols-dark.png
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/colorful/screenshots/full-light.png
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/colorful/screenshots/full-dark.png
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/colorful/screenshots/t9-dark.png
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/colorful/screenshots/symbols-dark.png
 cover: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/colorful/cover.jpg"
-currentVersion: "20261225"
+currentVersion: "20261226"
 versions:
+  - version: "20261226"
+    date: "2026-12-26"
+    changelog: "补充主题封面与平板 26 键中英文、数字 / 常用符号面板的按键级圆角色带配色；重新打包。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261226/colorful.xly
+        sha256: "de06a6c30ac90c97041fe456f128c1ec32f8a3eb1dcf99f0f7d66944d2590693"
+        size: "3.2 KB"
   - version: "20261225"
     date: "2026-12-25"
     changelog: "改用 .xly 打包并更新预览截图路径；配色与键位内容同 1.0.0。"

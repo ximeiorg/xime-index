@@ -1,0 +1,29 @@
+id: goat
+name: "羊年新春"
+author: Kor1
+description: "农历羊年新春主题：默认红色（朱砂红羊毛纹底 + 青玉草坡 + 萌羊立绘），内置「青草羊年」奶油青草配色可选；羊毛云团圆角键帽 .9.png、羊角玉环 2027 字标；亮暗双套；覆盖 26 键、数字面板、常用符号面板、九键、笔画与手写，并适配平板。需要 v3.8.0+。"
+tags:
+  - 布局
+  - 全键盘
+  - 配色
+  - 生肖
+repo: https://github.com/ximeiorg/xime-layouts
+license: GPL-3.0
+appVersion: ">=3.8.0"
+requiresSchemes: []
+screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/goat/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/goat/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/goat/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/goat/screenshots/4.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/goat/screenshots/5.jpg
+cover: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/goat/cover.jpg"
+currentVersion: "20261226"
+versions:
+  - version: "20261226"
+    date: "2026-12-26"
+    changelog: "首个版本：农历丁未羊年新春主题，默认红运羊年（朱砂红羊毛纹 + 萌羊立绘），内置青草羊年配色可选；羊毛云团圆角键帽与羊角玉环 2027 字标；覆盖 26 键/面板/九键/笔画/手写并适配平板。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261226/goat.xly
+        sha256: "84e70e59ae7a7fff8640a978b8ba5c90299ea07eb86d7421be24477a91d856f0"
+        size: "1.2 MB"

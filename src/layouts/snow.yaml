@@ -1,0 +1,29 @@
+id: snow
+name: "初雪"
+author: Kor1
+description: "冬天下雪主题：浅色晴雪冰蓝 + 上沿自然积雪/冰凌/雪松，深色星月雪夜，亮暗双套；冰蓝屋檐式积雪 .9.png 键帽（普通键/功能键两套不同雪檐与冰凌造型），基于默认 Xime 四菱形标识生成的雪帽 Logo；覆盖 26 键、数字 / 常用符号面板、九键、笔画与手写，并适配平板。需要 v3.8.0+。"
+tags:
+  - 布局
+  - 全键盘
+  - 配色
+  - 冬季
+repo: https://github.com/ximeiorg/xime-layouts
+license: GPL-3.0
+appVersion: ">=3.8.0"
+requiresSchemes: []
+screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/snow/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/snow/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/snow/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/snow/screenshots/4.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/snow/screenshots/5.jpg
+cover: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/snow/cover.jpg"
+currentVersion: "20261226"
+versions:
+  - version: "20261226"
+    date: "2026-12-26"
+    changelog: "首个版本：冬天下雪主题，浅色晴雪冰蓝 / 深色星月雪夜双套；背景上沿自然积雪与冰凌（不占满候选栏），键帽改为屋檐式垂挂积雪与冰凌，普通键 / 功能键各自使用不同雪形，基于默认四菱形标识生成的雪帽 Logo；覆盖 26 键 / 面板 / 九键 / 笔画 / 手写并适配平板。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261226/snow.xly
+        sha256: "01c518ddf3a9775bf2c451a33f1243d328778dca70b57503f1567679a0dbe855"
+        size: "276.7 KB"

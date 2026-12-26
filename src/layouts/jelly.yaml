@@ -1,0 +1,29 @@
+id: jelly
+name: "果冻软糖"
+author: Kor1
+description: "果冻软糖主题：厚墨描边键帽 + 柔性内光渐变 + 粉彩柔焦背景；薄荷绿/薰衣草紫/蜜桃粉/奶油黄要点键，奶白底星芒 space 字标空格与星糖 Logo；自带子集改名圆体字 JellyPop（SIL OFL）；亮暗双套，覆盖 26 键、数字/常用符号面板、九键、笔画与手写并适配平板。需要 v3.8.0+。"
+tags:
+  - 布局
+  - 全键盘
+  - 配色
+  - 甜品
+repo: https://github.com/ximeiorg/xime-layouts
+license: GPL-3.0
+appVersion: ">=3.8.0"
+requiresSchemes: []
+screenshots:
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/jelly/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/jelly/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/jelly/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/jelly/screenshots/4.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/jelly/screenshots/5.jpg
+cover: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/jelly/cover.jpg"
+currentVersion: "20261226"
+versions:
+  - version: "20261226"
+    date: "2026-12-26"
+    changelog: "首个版本：厚描边果冻键帽 + 柔光内晕渐变 + 粉彩柔焦底，星芒 space 字标空格与星糖 Logo，配套自制 JellyPop 圆体字；亮暗双套，覆盖 26 键 / 面板 / 九键 / 笔画 / 手写并适配平板。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261226/jelly.xly
+        sha256: "414507c954b918e5121614791b405643b9060965a5e7b2d2e4d092a7888ab736"
+        size: "465.8 KB"

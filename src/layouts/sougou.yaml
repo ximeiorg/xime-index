@@ -11,12 +11,19 @@ license: GPL-3.0
 appVersion: ">=3.5.0"
 requiresSchemes: []
 screenshots:
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/sougou/screenshots/0.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/sougou/screenshots/1.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/sougou/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/sougou/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/sougou/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/sougou/screenshots/2.jpg
 cover: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/sougou/cover.jpg"
-currentVersion: "20261225"
+currentVersion: "20261226"
 versions:
+  - version: "20261226"
+    date: "2026-12-26"
+    changelog: "补充主题封面与平板 26 键中英文、数字 / 常用符号面板键位及橙色 / 蓝色配色；重新打包。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261226/sougou.xly
+        sha256: "d947f50f29d0a4fdf20406eab40a198ac520778e734cd32724e1fec8264378ce"
+        size: "5.8 KB"
   - version: "20261225"
     date: "2026-12-25"
     changelog: "改用 .xly 打包并更新预览截图路径；配置同 1.0.0。"

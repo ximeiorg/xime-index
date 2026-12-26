@@ -11,13 +11,20 @@ license: GPL-3.0
 appVersion: ">=3.5.0"
 requiresSchemes: []
 screenshots:
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/wetype/screenshots/0.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/wetype/screenshots/1.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/wetype/screenshots/2.jpg
-  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261225/wetype/screenshots/3.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/wetype/screenshots/0.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/wetype/screenshots/1.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/wetype/screenshots/2.jpg
+  - https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@20261226/wetype/screenshots/3.jpg
 cover: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/wetype/cover.jpg"
-currentVersion: "20261225"
+currentVersion: "20261226"
 versions:
+  - version: "20261226"
+    date: "2026-12-26"
+    changelog: "补充主题封面与平板 26 键中英文、数字 / 常用符号面板键位及微信绿配色；重新打包。"
+    downloadUrl:
+      - url: https://github.com/ximeiorg/xime-layouts/releases/download/20261226/wetype.xly
+        sha256: "bea2602b3f1b175c7245fda4845cb760b8a383115a909ed097615d4143ae19a3"
+        size: "5.4 KB"
   - version: "20261225"
     date: "2026-12-25"
     changelog: "改用 .xly 打包并更新预览截图路径；配置同 1.0.0。"
