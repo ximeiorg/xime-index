@@ -38,7 +38,6 @@ banners:
 categories:
   - { id: all, label: "全部" }
   - { id: layouts, label: "布局", type: layout }
-  - { id: themes, label: "主题", type: layout, tag: "配色" }
   - { id: plugins, label: "插件", type: plugin }
   - { id: schemes, label: "方案", type: scheme }
   - { id: models, label: "模型", type: model }
