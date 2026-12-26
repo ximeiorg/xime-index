@@ -4,26 +4,6 @@ index_version: 1
 updated_at: "2026-12-26"
 
 banners:
-  - item: { type: layout, id: jelly }
-    badge: "甜品新上架"
-    title: "果冻软糖"
-    subtitle: "厚描边果冻键帽 · 柔光内晕 · 粉彩柔焦底"
-    image: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/jelly/banner.jpg"
-  - item: { type: layout, id: pudding }
-    badge: "甜品新上架"
-    title: "焦糖布丁"
-    subtitle: "暖奶胶囊键帽 · 焦糖 space 字标 · 自制圆体字"
-    image: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/pudding/banner.jpg"
-  - item: { type: layout, id: snow }
-    badge: "冬季新上架"
-    title: "初雪"
-    subtitle: "冬日雪景 · 上沿积雪 · 雪顶键帽"
-    image: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/snow/banner.jpg"
-  - item: { type: layout, id: goat }
-    badge: "春节新上架"
-    title: "羊年新春"
-    subtitle: "红运羊年 · 丁未羊年农历主题（含青草配色）"
-    image: "https://cdn.jsdelivr.net/gh/ximeiorg/xime-layouts@main/goat/banner.jpg"
   - item: { type: layout, id: newyear }
     badge: "新上架"
     title: "元旦 2027"
@@ -68,10 +48,6 @@ sections:
     subtitle: "换一套键盘心情"
     type: layout
     items:
-      - jelly
-      - pudding
-      - snow
-      - goat
       - newyear
       - modernia
       - pixel
