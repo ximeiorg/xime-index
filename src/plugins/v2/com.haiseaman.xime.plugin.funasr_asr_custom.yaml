@@ -1,7 +1,7 @@
 id: com.haiseaman.xime.plugin.funasr_asr_custom
 name: 阿里百炼 FunAsr（增强版）
 author: HaiSeaman
-description: "自用增强版：阿里百炼千问 3.1 在线语音识别，支持官方参数设置与个人词库热词。使用阿里云控制台获取的 API Key"
+description: "自用增强版：阿里百炼千问 3.1 / 4.0 在线语音识别，支持 4.0 专属地址、润色等级与提示词、实时说话人分离、官方参数设置与个人词库热词。使用阿里云控制台获取的 API Key"
 type: remote
 tags:
 - 语音
@@ -19,11 +19,20 @@ capabilities:
 network:
   hosts:
   - dashscope.aliyuncs.com
+  allowCustomHosts: true
 homepage: https://github.com/HaiSeaman/Xime
 license: GPL-3.0
 appVersion: '>=3.0.0'
-currentVersion: 1.0.1
+currentVersion: 1.1.1
 versions:
+- version: 1.1.1
+  date: '2026-12-31'
+  changelog: 新增千问 4.0 流式模型与专属地址校验，补齐润色等级/提示词、实时说话人分离与参数互斥防护，修复 5 处会话状态隐患，并声明 allowCustomHosts
+  downloadUrl:
+  - url: https://github.com/HaiSeaman/Xime/releases/download/funasr-asr-v1.1.1/funasr-asr-1.1.1.xipk
+    size: 13.6 KB
+    sha256: b20abe8414ceb9f9a102b2a4d441209f731023b33ba85a39a39c07f3dbe725c9
+    sizeBytes: 13893
 - version: 1.0.1
   date: '2026-12-22'
   changelog: 初始发布：千问 3.1 增强版，支持 3.1 流式/消息式模型全部官方参数与个人词典热词
